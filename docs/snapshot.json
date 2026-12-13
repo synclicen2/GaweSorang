@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:37:25Z",
+  "generated_at": "2026-12-13T09:38:05Z",
   "policy_mode": "autopilot",
   "totals": {
     "tickets": 11,
@@ -23,19 +23,19 @@
     }
   },
   "latest_recap": {
-    "id": "R-12130931",
-    "at": "2026-12-13T09:31:27Z",
+    "id": "R-12130938",
+    "at": "2026-12-13T09:38:05Z",
     "horizon_h": 12,
     "totals": {
       "tickets_total": 11,
-      "published_24h": 1,
+      "published_24h": 0,
       "failed_24h": 0,
       "avg_score": 80.0
     },
     "per_line": {
       "kartu_kutipan": {
         "total": 7,
-        "published": 1,
+        "published": 0,
         "failed": 0,
         "themes": [
           "belajar",
@@ -63,66 +63,11 @@
       "Data terbatas (mode offline)."
     ],
     "proposals": [
+      "Belum ada publikasi — jalankan siklus produksi.",
       "Pertahankan ritme publikasi berkala."
     ]
   },
   "recent_ledger": [
-    {
-      "at": "2026-12-13T09:30:09Z",
-      "actor": "worker.evaluasi",
-      "action": "evaluate",
-      "subject": "R-12130930",
-      "result": "ok",
-      "detail": {
-        "published_24h": 2,
-        "usulan": [
-          "Pertahankan ritme publikasi berkala."
-        ]
-      }
-    },
-    {
-      "at": "2026-12-13T09:30:09Z",
-      "actor": "orchestrator",
-      "action": "recap",
-      "subject": "R-12130930",
-      "result": "ok",
-      "detail": {
-        "usulan": [
-          "Pertahankan ritme publikasi berkala."
-        ]
-      }
-    },
-    {
-      "at": "2026-12-13T09:30:09Z",
-      "actor": "orchestrator",
-      "action": "cycle.end",
-      "subject": "",
-      "result": "ok",
-      "detail": {
-        "terbit": 2,
-        "menunggu": 0,
-        "gagal": 0,
-        "tiket": 2
-      }
-    },
-    {
-      "at": "2026-12-13T09:31:22Z",
-      "actor": "orchestrator",
-      "action": "cycle.start",
-      "subject": "",
-      "result": "mulai",
-      "detail": {}
-    },
-    {
-      "at": "2026-12-13T09:31:24Z",
-      "actor": "worker.preproduksi",
-      "action": "brief",
-      "subject": "kartu_kutipan-12130931108",
-      "result": "ok",
-      "detail": {
-        "tema": "kemajuan"
-      }
-    },
     {
       "at": "2026-12-13T09:31:25Z",
       "actor": "orchestrator",
@@ -214,9 +159,73 @@
         "gagal": 0,
         "tiket": 1
       }
+    },
+    {
+      "at": "2026-12-13T09:37:58Z",
+      "actor": "orchestrator",
+      "action": "cycle.start",
+      "subject": "",
+      "result": "mulai",
+      "detail": {}
+    },
+    {
+      "at": "2026-12-13T09:38:02Z",
+      "actor": "orchestrator",
+      "action": "initiate",
+      "subject": "",
+      "result": "ok",
+      "detail": {
+        "tiket": []
+      }
+    },
+    {
+      "at": "2026-12-13T09:38:02Z",
+      "actor": "orchestrator",
+      "action": "dispatch",
+      "subject": "",
+      "result": "ok",
+      "detail": {
+        "terbit": 0,
+        "tunda": 0,
+        "gagal": 0
+      }
+    },
+    {
+      "at": "2026-12-13T09:38:05Z",
+      "actor": "worker.evaluasi",
+      "action": "evaluate",
+      "subject": "R-12130938",
+      "result": "ok",
+      "detail": {
+        "published_24h": 0,
+        "usulan": [
+          "Belum ada publikasi — jalankan siklus produksi.",
+          "Pertahankan ritme publikasi berkala."
+        ]
+      }
+    },
+    {
+      "at": "2026-12-13T09:38:05Z",
+      "actor": "orchestrator",
+      "action": "recap",
+      "subject": "R-12130938",
+      "result": "ok",
+      "detail": {
+        "usulan": [
+          "Belum ada publikasi — jalankan siklus produksi.",
+          "Pertahankan ritme publikasi berkala."
+        ]
+      }
     }
   ],
   "recent_events": [
+    {
+      "at": "2026-12-13T09:37:58Z",
+      "kind": "cycle.start",
+      "ticket": null,
+      "worker": "orchestrator",
+      "detail": {}
+    },
     {
       "at": "2026-12-13T09:31:27Z",
       "kind": "cycle.end",

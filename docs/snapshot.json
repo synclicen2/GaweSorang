@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T11:30:22Z",
+  "generated_at": "2026-12-13T14:32:19Z",
   "policy_mode": "autopilot",
   "totals": {
     "tickets": 14,
@@ -419,19 +419,19 @@
     }
   },
   "latest_recap": {
-    "id": "R-12131130",
-    "at": "2026-12-13T11:30:22Z",
+    "id": "R-12131432",
+    "at": "2026-12-13T14:32:19Z",
     "horizon_h": 12,
     "totals": {
       "tickets_total": 14,
-      "published_24h": 1,
+      "published_24h": 0,
       "failed_24h": 0,
       "avg_score": 80.0
     },
     "per_line": {
       "kartu_kutipan": {
         "total": 10,
-        "published": 1,
+        "published": 0,
         "failed": 0,
         "themes": [
           "belajar",
@@ -462,78 +462,11 @@
       "Data terbatas (mode offline)."
     ],
     "proposals": [
+      "Belum ada publikasi — jalankan siklus produksi.",
       "Pertahankan ritme publikasi berkala."
     ]
   },
   "recent_ledger": [
-    {
-      "at": "2026-12-13T11:20:56Z",
-      "actor": "orchestrator",
-      "action": "dispatch",
-      "subject": "",
-      "result": "ok",
-      "detail": {
-        "terbit": 1,
-        "tunda": 0,
-        "gagal": 0
-      }
-    },
-    {
-      "at": "2026-12-13T11:20:56Z",
-      "actor": "worker.evaluasi",
-      "action": "evaluate",
-      "subject": "R-12131120",
-      "result": "ok",
-      "detail": {
-        "published_24h": 1,
-        "usulan": [
-          "Pertahankan ritme publikasi berkala."
-        ]
-      }
-    },
-    {
-      "at": "2026-12-13T11:20:56Z",
-      "actor": "orchestrator",
-      "action": "recap",
-      "subject": "R-12131120",
-      "result": "ok",
-      "detail": {
-        "usulan": [
-          "Pertahankan ritme publikasi berkala."
-        ]
-      }
-    },
-    {
-      "at": "2026-12-13T11:20:56Z",
-      "actor": "orchestrator",
-      "action": "cycle.end",
-      "subject": "",
-      "result": "ok",
-      "detail": {
-        "terbit": 1,
-        "menunggu": 0,
-        "gagal": 0,
-        "tiket": 1
-      }
-    },
-    {
-      "at": "2026-12-13T11:30:21Z",
-      "actor": "orchestrator",
-      "action": "cycle.start",
-      "subject": "",
-      "result": "mulai",
-      "detail": {}
-    },
-    {
-      "at": "2026-12-13T11:30:21Z",
-      "actor": "worker.preproduksi",
-      "action": "brief",
-      "subject": "kartu_kutipan-12131130916",
-      "result": "ok",
-      "detail": {
-        "tema": "kerja keras"
-      }
-    },
     {
       "at": "2026-12-13T11:30:21Z",
       "actor": "orchestrator",
@@ -612,9 +545,95 @@
           "Pertahankan ritme publikasi berkala."
         ]
       }
+    },
+    {
+      "at": "2026-12-13T11:30:22Z",
+      "actor": "orchestrator",
+      "action": "cycle.end",
+      "subject": "",
+      "result": "ok",
+      "detail": {
+        "terbit": 1,
+        "menunggu": 0,
+        "gagal": 0,
+        "tiket": 1
+      }
+    },
+    {
+      "at": "2026-12-13T14:32:18Z",
+      "actor": "orchestrator",
+      "action": "cycle.start",
+      "subject": "",
+      "result": "mulai",
+      "detail": {}
+    },
+    {
+      "at": "2026-12-13T14:32:19Z",
+      "actor": "orchestrator",
+      "action": "initiate",
+      "subject": "",
+      "result": "ok",
+      "detail": {
+        "tiket": []
+      }
+    },
+    {
+      "at": "2026-12-13T14:32:19Z",
+      "actor": "orchestrator",
+      "action": "dispatch",
+      "subject": "",
+      "result": "ok",
+      "detail": {
+        "terbit": 0,
+        "tunda": 0,
+        "gagal": 0
+      }
+    },
+    {
+      "at": "2026-12-13T14:32:19Z",
+      "actor": "worker.evaluasi",
+      "action": "evaluate",
+      "subject": "R-12131432",
+      "result": "ok",
+      "detail": {
+        "published_24h": 0,
+        "usulan": [
+          "Belum ada publikasi — jalankan siklus produksi.",
+          "Pertahankan ritme publikasi berkala."
+        ]
+      }
+    },
+    {
+      "at": "2026-12-13T14:32:19Z",
+      "actor": "orchestrator",
+      "action": "recap",
+      "subject": "R-12131432",
+      "result": "ok",
+      "detail": {
+        "usulan": [
+          "Belum ada publikasi — jalankan siklus produksi.",
+          "Pertahankan ritme publikasi berkala."
+        ]
+      }
     }
   ],
   "recent_events": [
+    {
+      "at": "2026-12-13T14:32:18Z",
+      "kind": "cycle.start",
+      "ticket": null,
+      "worker": "orchestrator",
+      "detail": {}
+    },
+    {
+      "at": "2026-12-13T11:30:22Z",
+      "kind": "cycle.end",
+      "ticket": null,
+      "worker": "orchestrator",
+      "detail": {
+        "published": 1
+      }
+    },
     {
       "at": "2026-12-13T11:30:21Z",
       "kind": "cycle.start",
@@ -693,22 +712,6 @@
       "worker": "orchestrator",
       "detail": {
         "published": 2
-      }
-    },
-    {
-      "at": "2026-12-13T09:30:09Z",
-      "kind": "cycle.start",
-      "ticket": null,
-      "worker": "orchestrator",
-      "detail": {}
-    },
-    {
-      "at": "2026-12-13T09:30:09Z",
-      "kind": "cycle.end",
-      "ticket": null,
-      "worker": "orchestrator",
-      "detail": {
-        "published": 4
       }
     }
   ]

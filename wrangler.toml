@@ -1,0 +1,12 @@
+name = "gawesorang-admin"
+main = "cloudflare/worker.js"
+compatibility_date = "2026-12-01"
+
+# Deploy pertama kali:
+#   npx wrangler deploy
+# URL: https://gawesorang-admin.<subdomain-akun>.workers.dev
+# Set secret (wajib agar login berfungsi):
+#   python3 cloudflare/gen_secrets.py   -> ikuti perintah wrangler secret put yang dicetak
+
+[observability]
+enabled = true

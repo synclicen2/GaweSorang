@@ -215,6 +215,22 @@
         "gallery/kartu_kutipan/kartu_kutipan-12130931108.png",
         "gallery/kartu_kutipan/kartu_kutipan-12130931108.svg"
       ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Konsistensi",
+      "theme": "konsistensi",
+      "quote": "Sedikit tapi rutin mengalahkan banyak tapi sesekali",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12131105927.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12131105927",
+      "published_at": "2026-12-13T11:05:40Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12131105927.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12131105927.svg"
+      ]
     }
   ]
 }

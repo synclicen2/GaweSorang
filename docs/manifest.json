@@ -1,0 +1,120 @@
+{
+  "items": [
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Fokus",
+      "theme": "fokus",
+      "quote": "Tongkat kayu dan tongkat besi keduanya jadi besar kalau diarahkan",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12130930508.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12130930508",
+      "published_at": "2026-12-13T09:30:08Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12130930508.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12130930508.svg"
+      ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Kerja Keras",
+      "theme": "kerja keras",
+      "quote": "Keringat hari ini adalah penghematan penyesalan esok",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12130930163.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12130930163",
+      "published_at": "2026-12-13T09:30:08Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12130930163.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12130930163.svg"
+      ]
+    },
+    {
+      "line": "template_desain",
+      "label": "Template Desain",
+      "title": "Template Promo #2",
+      "theme": "promo",
+      "purpose": "promo",
+      "headline": "POTONGAN 40%",
+      "sub": "Berlaku akhir pekan ini saja",
+      "variants": 5,
+      "image": "gallery/template_desain/template_desain-12130930955-feed0.png",
+      "url": "",
+      "ticket": "template_desain-12130930955",
+      "published_at": "2026-12-13T09:30:09Z",
+      "files": [
+        "gallery/template_desain/template_desain-12130930955-feed0.png",
+        "gallery/template_desain/template_desain-12130930955-feed0.svg",
+        "gallery/template_desain/template_desain-12130930955-feed1.png",
+        "gallery/template_desain/template_desain-12130930955-feed1.svg",
+        "gallery/template_desain/template_desain-12130930955-feed2.png",
+        "gallery/template_desain/template_desain-12130930955-feed2.svg",
+        "gallery/template_desain/template_desain-12130930955-story0.png",
+        "gallery/template_desain/template_desain-12130930955-story0.svg",
+        "gallery/template_desain/template_desain-12130930955-story1.png",
+        "gallery/template_desain/template_desain-12130930955-story1.svg"
+      ]
+    },
+    {
+      "line": "template_desain",
+      "label": "Template Desain",
+      "title": "Template Promo #1",
+      "theme": "promo",
+      "purpose": "promo",
+      "headline": "POTONGAN 40%",
+      "sub": "Berlaku akhir pekan ini saja",
+      "variants": 5,
+      "image": "gallery/template_desain/template_desain-12130930460-feed0.png",
+      "url": "",
+      "ticket": "template_desain-12130930460",
+      "published_at": "2026-12-13T09:30:09Z",
+      "files": [
+        "gallery/template_desain/template_desain-12130930460-feed0.png",
+        "gallery/template_desain/template_desain-12130930460-feed0.svg",
+        "gallery/template_desain/template_desain-12130930460-feed1.png",
+        "gallery/template_desain/template_desain-12130930460-feed1.svg",
+        "gallery/template_desain/template_desain-12130930460-feed2.png",
+        "gallery/template_desain/template_desain-12130930460-feed2.svg",
+        "gallery/template_desain/template_desain-12130930460-story0.png",
+        "gallery/template_desain/template_desain-12130930460-story0.svg",
+        "gallery/template_desain/template_desain-12130930460-story1.png",
+        "gallery/template_desain/template_desain-12130930460-story1.svg"
+      ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Keberanian",
+      "theme": "keberanian",
+      "quote": "Takut boleh, mundur jangan",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12130930922.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12130930922",
+      "published_at": "2026-12-13T09:30:09Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12130930922.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12130930922.svg"
+      ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Disiplin",
+      "theme": "disiplin",
+      "quote": "Rajin pangkal pandai",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12130930927.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12130930927",
+      "published_at": "2026-12-13T09:30:09Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12130930927.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12130930927.svg"
+      ]
+    }
+  ]
+}

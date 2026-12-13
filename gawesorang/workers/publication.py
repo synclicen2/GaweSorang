@@ -12,9 +12,31 @@ import os
 from typing import List, Optional
 
 from .. import models
-from ..config import docs_dir, gallery_dir
+from ..config import docs_dir, gallery_dir, ROOT
 from .base import Worker
 from ..recipes import get
+
+
+def _rel_to_docs(p: str) -> str:
+    """Path relatif terhadap docs/ untuk dipakai di GitHub Pages.
+
+    Menerima absolut sandbox, rel-root (dari artefak produksi),
+    atau rel-docs; selalu mengembalikan rel-docs.
+    """
+    d = docs_dir()
+    if os.path.isabs(p):
+        try:
+            rp = os.path.relpath(p, d)
+        except ValueError:
+            return p.replace(os.sep, "/")
+        return rp.replace(os.sep, "/")
+    # relatif root repo (mis. docs/gallery/x.png)
+    try:
+        ap = os.path.normpath(os.path.join(ROOT, p))
+        rp = os.path.relpath(ap, d)
+    except ValueError:
+        return p
+    return rp.replace(os.sep, "/")
 
 
 class PublicationWorker(Worker):
@@ -41,7 +63,13 @@ class PublicationWorker(Worker):
         entry = recipe.summary(brief, art)
         entry["ticket"] = t.id
         entry["published_at"] = models._now()
-        entry["files"] = [f["path"] for f in art.files]
+        entry["files"] = [_rel_to_docs(f["path"]) for f in art.files]
+        if entry.get("image"):
+            entry["image"] = _rel_to_docs(entry["image"])
+        elif entry["files"]:
+            pngs = [f for f in entry["files"] if f.endswith(".png")]
+            if pngs:
+                entry["image"] = pngs[0]
         # ganti entri lama untuk tiket yang sama
         manifest["items"] = [x for x in manifest.get("items", [])
                               if x.get("ticket") != t.id]
@@ -50,6 +78,10 @@ class PublicationWorker(Worker):
 
         with open(manifest_path, "w", encoding="utf-8") as f:
             json.dump(manifest, f, indent=2, ensure_ascii=False)
+        # berkas galeri dijamin ada (hasil render worker produksi)
+        for f in entry["files"]:
+            assert os.path.exists(
+                os.path.join(docs_dir(), f)), f"berkas galeri hilang: {f}"
 
         site = self.policy.get("publication.site_url", "")
         pub = models.Publication(
@@ -61,5 +93,6 @@ class PublicationWorker(Worker):
         t.updated_at = models._now()
         self.state.upsert_ticket(t)
         self.log("publish", subject=t.id, result="ok",
-                 detail={"kanal": pub.channels, "berkas": entry["files"]})
+                 detail={"kanal": pub.channels,
+                         "berkas": entry["files"]})
         return pub

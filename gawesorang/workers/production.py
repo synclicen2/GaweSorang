@@ -2,6 +2,7 @@
 
 Worker ini hanya memanggil resep lini (svg -> png, dsb.);
 tidak berhubungan langsung dengan platform eksternal.
+Path yang disimpan relatif terhadap root repo (portabel).
 """
 
 import os
@@ -10,6 +11,14 @@ from typing import List, Optional
 from .. import models
 from .base import Worker
 from ..recipes import get
+from ..config import ROOT
+
+
+def _rel_to_root(p: str) -> str:
+    try:
+        return os.path.relpath(p, ROOT).replace(os.sep, "/")
+    except ValueError:
+        return p
 
 
 class ProductionWorker(Worker):
@@ -43,6 +52,9 @@ class ProductionWorker(Worker):
             t.updated_at = models._now()
             self.state.upsert_ticket(t)
             return None
+        # simpan path relatif root repo
+        files = [{"path": _rel_to_root(f["path"]), "kind": f["kind"]}
+                 for f in files]
         art = models.Artifact(ticket=t.id, line=t.line, files=files,
                               meta={"recipe": brief.recipe or "default"})
         t.status = models.STATUS_PRODUCED

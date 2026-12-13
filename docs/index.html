@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GaweSorang — Pabrik Konten Otonom</title>
+<meta name="description" content="Dashboard pabrik konten otonom GaweSorang: orkestrator, empat worker, galeri publikasi.">
+<style>
+:root{
+  --ph:#2a1b4d;        /* purple haze */
+  --ph-deep:#1a1033;
+  --night:#0d1b4c;     /* biru malam */
+  --night-ink:#0a1130;
+  --gold:#d4af37;
+  --gold-soft:#e8d9a8;
+  --cream:#f5e7c8;
+  --glow:#8a5cf6;
+  --ok:#3ddc97; --bad:#ff6b8a; --dim:#9aa3c7;
+  --card:rgba(255,255,255,.05);
+  --line:rgba(212,175,55,.25);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Segoe UI',system-ui,-apple-system,'Noto Sans',sans-serif;
+  color:var(--cream);
+  background:
+    radial-gradient(1100px 600px at 85% -10%, rgba(138,92,246,.28), transparent 60%),
+    radial-gradient(900px 500px at -10% 110%, rgba(13,27,76,.9), transparent 55%),
+    linear-gradient(160deg, var(--ph-deep) 0%, var(--night-ink) 55%, #071026 100%);
+  min-height:100vh;
+  line-height:1.6;
+}
+.wrap{max-width:1160px;margin:0 auto;padding:clamp(14px,3vw,32px)}
+a{color:var(--gold);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* ---------- header ---------- */
+header.hero{padding:clamp(18px,4vw,44px) 0 clamp(10px,2vw,22px)}
+.brand{
+  display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+}
+.logo{
+  width:54px;height:54px;border-radius:16px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--glow),var(--night) 70%);
+  border:1px solid var(--line);
+  display:grid;place-items:center;
+  box-shadow:0 0 24px rgba(138,92,246,.35);
+}
+.logo svg{width:30px;height:30px}
+h1{
+  font-size:clamp(1.6rem,5vw,2.6rem);
+  letter-spacing:.14em;font-weight:700;
+  background:linear-gradient(90deg,var(--gold) 0%,var(--gold-soft) 45%,var(--glow) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.tagline{color:var(--dim);font-size:clamp(.85rem,2.4vw,1.05rem);margin-top:6px}
+.mode{
+  margin-left:auto;display:inline-flex;align-items:center;gap:8px;
+  border:1px solid var(--line);border-radius:999px;
+  padding:6px 14px;font-size:.8rem;color:var(--gold-soft);
+  background:rgba(212,175,55,.07);
+}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);
+  box-shadow:0 0 10px var(--ok);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.4}}
+
+/* ---------- nav ---------- */
+nav{position:sticky;top:0;z-index:20;margin:14px 0 22px;
+  backdrop-filter:blur(10px);
+  background:rgba(10,17,48,.72);border:1px solid var(--line);
+  border-radius:14px;overflow:hidden}
+nav .in{display:flex;gap:4px;overflow-x:auto;padding:6px}
+nav a{
+  white-space:nowrap;padding:8px 14px;border-radius:10px;color:var(--cream);
+  font-size:.9rem;transition:.2s;border:1px solid transparent;
+}
+nav a:hover{background:rgba(138,92,246,.18);text-decoration:none;color:#fff}
+nav a.active{background:rgba(212,175,55,.14);border-color:var(--line);color:var(--gold)}
+
+/* ---------- kartu status ---------- */
+.grid{display:grid;gap:14px}
+.stats{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:16px;
+  padding:16px 18px;position:relative;overflow:hidden;
+}
+.card::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(135deg,rgba(138,92,246,.08),transparent 45%)}
+.num{font-size:clamp(1.8rem,6vw,2.6rem);font-weight:800;color:var(--gold);
+  line-height:1.1}
+.lab{font-size:.8rem;color:var(--dim);letter-spacing:.08em;text-transform:uppercase}
+.sub{font-size:.78rem;color:var(--dim);margin-top:4px}
+
+/* ---------- bagian ---------- */
+section{margin:26px 0}
+h2{
+  font-size:clamp(1.15rem,3.4vw,1.5rem);color:var(--gold-soft);
+  letter-spacing:.06em;margin-bottom:14px;
+  display:flex;align-items:center;gap:10px;
+}
+h2::before{content:"";width:10px;height:26px;border-radius:4px;
+  background:linear-gradient(180deg,var(--gold),var(--glow));flex:0 0 auto}
+.muted{color:var(--dim)}
+.badge{display:inline-block;font-size:.72rem;border:1px solid var(--line);
+  border-radius:999px;padding:2px 10px;color:var(--gold-soft);
+  background:rgba(212,175,55,.08);margin-left:8px;vertical-align:middle}
+
+/* ---------- tabel ---------- */
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;
+  background:rgba(10,17,48,.5)}
+table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:560px}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid rgba(255,255,255,.06)}
+th{color:var(--gold);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;
+  background:rgba(212,175,55,.07)}
+tr:last-child td{border-bottom:none}
+td .theme-pill{display:inline-block;background:rgba(138,92,246,.2);
+  border:1px solid rgba(138,92,246,.4);border-radius:999px;
+  padding:1px 10px;font-size:.75rem;color:#cfc4ff}
+.status{font-size:.78rem;padding:2px 10px;border-radius:999px}
+.status.published,.status.evaluated{background:rgba(61,220,151,.14);color:var(--ok)}
+.status.failed{background:rgba(255,107,138,.14);color:var(--bad)}
+.status.planned,.status.briefed,.status.produced{background:rgba(154,163,199,.14);color:var(--dim)}
+
+/* ---------- galeri ---------- */
+.gallery{display:grid;gap:16px;
+  grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.gcard{
+  border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  background:var(--card);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.gcard:hover{transform:translateY(-5px);
+  box-shadow:0 14px 40px rgba(138,92,246,.28)}
+.gimg{position:relative;aspect-ratio:4/5;overflow:hidden;background:#0b1230}
+.gimg img{width:100%;height:100%;object-fit:cover;display:block}
+.gbody{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px}
+.gtitle{font-weight:700;font-size:.95rem;color:#fff}
+.gmeta{font-size:.78rem;color:var(--dim)}
+.gacts{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
+.btn{
+  display:inline-flex;align-items:center;gap:6px;font-size:.78rem;
+  border-radius:999px;padding:6px 13px;border:1px solid var(--line);
+  color:var(--gold);background:rgba(212,175,55,.09);transition:.2s;
+}
+.btn:hover{background:rgba(212,175,55,.22);color:#fff;text-decoration:none}
+.btn.ghost{color:var(--cream);border-color:rgba(255,255,255,.14);
+  background:rgba(255,255,255,.05)}
+.gtag{position:absolute;top:10px;left:10px;font-size:.68rem;
+  background:rgba(10,17,48,.8);border:1px solid var(--line);
+  color:var(--gold-soft);border-radius:999px;padding:3px 10px}
+
+/* ---------- ledger & keputusan ---------- */
+.two{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:860px){.two{grid-template-columns:1.2fr .8fr}}
+.insight{
+  border-left:3px solid var(--gold);padding:10px 14px;margin-bottom:10px;
+  background:rgba(212,175,55,.06);border-radius:0 10px 10px 0;
+  font-size:.9rem}
+.proposal{
+  border-left:3px solid var(--glow);padding:10px 14px;margin-bottom:10px;
+  background:rgba(138,92,246,.1);border-radius:0 10px 10px 0;font-size:.9rem}
+.ledgerlist{list-style:none;font-size:.82rem;max-height:320px;overflow:auto}
+.ledgerlist li{
+  padding:8px 4px;border-bottom:1px dashed rgba(255,255,255,.08);
+  display:flex;gap:10px;flex-wrap:wrap}
+.ledgerlist .t{color:var(--dim);font-variant-numeric:tabular-nums;flex:0 0 auto}
+.ledgerlist .a{color:var(--glow);font-weight:600;flex:0 0 auto}
+.ledgerlist .r{color:var(--cream);word-break:break-word}
+.ledgerlist .res-ok{color:var(--ok)} .ledgerlist .res-gagal{color:var(--bad)}
+
+/* ---------- arsitektur ---------- */
+.arch{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:860px){.arch{grid-template-columns:repeat(4,1fr)}}
+.role{
+  border:1px solid var(--line);border-radius:16px;padding:16px;
+  background:linear-gradient(180deg,rgba(138,92,246,.12),rgba(13,27,76,.35))}
+.role h3{color:var(--gold);font-size:1rem;margin-bottom:8px;letter-spacing:.04em}
+.role ul{list-style:none;font-size:.82rem;color:var(--cream)}
+.role li{padding:5px 0 5px 18px;position:relative}
+.role li::before{content:"▸";position:absolute;left:0;color:var(--glow)}
+.role .who{font-size:.72rem;color:var(--dim);margin-top:10px;
+  border-top:1px dashed rgba(255,255,255,.12);padding-top:8px}
+
+/* ---------- footer ---------- */
+footer{margin-top:40px;padding:18px 0 8px;border-top:1px solid var(--line);
+  color:var(--dim);font-size:.8rem;display:flex;gap:10px;flex-wrap:wrap;
+  justify-content:space-between}
+
+/* ---------- responsif ---------- */
+@media(max-width:640px){
+  .tblwrap{border-radius:12px}
+  nav .in{padding:4px}
+  nav a{padding:7px 10px;font-size:.82rem}
+  .gcard{border-radius:14px}
+  .mode{margin-left:0;width:100%;justify-content:center}
+}
+.skel{color:var(--dim);font-style:italic}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="brand">
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none">
+        <path d="M4 19V5l8 6 8-6v14" stroke="#d4af37" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="12" cy="19" r="1.6" fill="#8a5cf6"/>
+      </svg>
+    </div>
+    <div>
+      <h1>GaweSorang</h1>
+      <div class="tagline">Pabrik konten otonom · Admin → Orkestrator → Worker</div>
+    </div>
+    <span class="mode" id="modeChip"><span class="dot"></span><span id="modeTxt">autopilot</span></span>
+  </div>
+</header>
+
+<nav aria-label="navigasi">
+  <div class="in">
+    <a href="#ringkasan" class="active">Ringkasan</a>
+    <a href="#galeri">Galeri</a>
+    <a href="#tiket">Tiket</a>
+    <a href="#keputusan">Keputusan</a>
+    <a href="#arsitektur">Arsitektur</a>
+    <a href="#audit">Audit</a>
+  </div>
+</nav>
+
+<section id="ringkasan">
+  <h2>Ringkasan Pabrik</h2>
+  <div class="grid stats" id="statCards">
+    <div class="card"><div class="num" id="stTotal">–</div>
+      <div class="lab">Tiket Total</div>
+      <div class="sub" id="stTotalSub">memuat…</div></div>
+    <div class="card"><div class="num" id="stPub">–</div>
+      <div class="lab">Terpublikasi</div>
+      <div class="sub">di galeri GitHub Pages</div></div>
+    <div class="card"><div class="num" id="stFail">–</div>
+      <div class="lab">Gagal</div>
+      <div class="sub">dikutip dari ledger</div></div>
+    <div class="card"><div class="num" id="stRekap">–</div>
+      <div class="lab">Siklus Terakhir</div>
+      <div class="sub" id="stRekapSub">waktu rekap</div></div>
+  </div>
+</section>
+
+<section id="galeri">
+  <h2>Galeri Publikasi <span class="badge" id="gcount">0 karya</span></h2>
+  <p class="muted" style="margin-bottom:12px">
+    Semua karya dihasilkan worker Produksi lalu disalurkan worker Publikasi ke galeri ini.
+    SVG sumber tersedia untuk diedit ulang.</p>
+  <div class="gallery" id="galleryGrid">
+    <div class="gcard"><div class="gimg skel">memuat galeri…</div></div>
+  </div>
+</section>
+
+<section id="tiket">
+  <h2>Tiket Produksi</h2>
+  <div class="tblwrap">
+    <table id="ticketTbl">
+      <thead><tr>
+        <th>Tiket</th><th>Lini</th><th>Tema</th><th>Status</th>
+        <th>Skor</th><th>Diperbarui</th>
+      </tr></thead>
+      <tbody><tr><td colspan="6" class="skel">memuat…</td></tr></tbody>
+    </table>
+  </div>
+</section>
+
+<section id="keputusan">
+  <h2>Keputusan Orkestrator</h2>
+  <div class="two">
+    <div class="card">
+      <div class="lab" style="margin-bottom:10px">Insight (pola terlihat)</div>
+      <div id="insightBox"><div class="skel">memuat…</div></div>
+    </div>
+    <div class="card">
+      <div class="lab" style="margin-bottom:10px">Usulan siklus berikutnya</div>
+      <div id="proposalBox"><div class="skel">memuat…</div></div>
+      <div class="lab" style="margin:14px 0 8px">Rekap per lini</div>
+      <div id="perlineBox" class="muted" style="font-size:.85rem">–</div>
+    </div>
+  </div>
+</section>
+
+<section id="arsitektur">
+  <h2>Arsitektur Sistem</h2>
+  <div class="arch">
+    <div class="role">
+      <h3>👑 Admin</h3>
+      <ul>
+        <li>pemilik kebijakan (policy.json)</li>
+        <li>aktifkan/matikan worker</li>
+        <li>atur lini & batch</li>
+        <li>audit penuh (ledger)</li>
+      </ul>
+      <div class="who">aktor: manusia (Anda)</div>
+    </div>
+    <div class="role">
+      <h3>🧠 Orkestrator</h3>
+      <ul>
+        <li>inisiasi tiket per lini</li>
+        <li>dispatch worker</li>
+        <li>baca rekap → putuskan langkah</li>
+        <li>toleransi gagal (retry)</li>
+      </ul>
+      <div class="who">aktor: gawesorang.orchestrator</div>
+    </div>
+    <div class="role">
+      <h3>🛠️ Worker ×4</h3>
+      <ul>
+        <li>Pre-Produksi: brief (AI)</li>
+        <li>Produksi: render SVG→PNG</li>
+        <li>Publikasi: manifest+galeri</li>
+        <li>Evaluasi: rekap+skor</li>
+      </ul>
+      <div class="who">aktor: worker.* (RBAC terbatas)</div>
+    </div>
+    <div class="role">
+      <h3>🔁 Lingkaran Umpan Balik</h3>
+      <ul>
+        <li>evaluasi → insight</li>
+        <li>usulan → inisiasi baru</li>
+        <li>anti-repetisi tema</li>
+        <li>snapshot → dashboard</li>
+      </ul>
+      <div class="who">data: snapshot.json tiap siklus</div>
+    </div>
+  </div>
+</section>
+
+<section id="audit">
+  <h2>Jejak Audit (Ledger)</h2>
+  <p class="muted" style="margin-bottom:12px">
+    Kekuasaan penuh, keterlacakan penuh — setiap tindakan tercatat: siapa, kapan, apa.</p>
+  <div class="card">
+    <ul class="ledgerlist" id="ledgerList"><li class="skel">memuat…</li></ul>
+  </div>
+</section>
+
+<footer>
+  <span>GaweSorang · pabrik konten otonom · dibangun di atas layanan gratis (Actions, Models, Pages)</span>
+  <span><a href="https://github.com/synclicen2/GaweSorang" target="_blank" rel="noopener">Repo GitHub</a> ·
+    <a href="manifest.json" target="_blank" rel="noopener">manifest.json</a> ·
+    <a href="snapshot.json" target="_blank" rel="noopener">snapshot.json</a></span>
+</footer>
+</div>
+
+<script>
+"use strict";
+/* ---------- util ---------- */
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g,
+  c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmtTime = (iso) => {
+  if (!iso) return "–";
+  const d = new Date(iso);
+  return isNaN(d) ? iso : d.toLocaleString("id-ID", {dateStyle:"medium", timeStyle:"short"});
+};
+
+/* ---------- muat data ---------- */
+async function fetchJSON(url){
+  const r = await fetch(url, {cache:"no-store"});
+  if (!r.ok) throw new Error(url + " -> " + r.status);
+  return r.json();
+}
+
+function renderStats(snap, manifest){
+  const t = snap?.totals ?? {};
+  $("#stTotal").textContent = t.tickets ?? "–";
+  const lines = Object.entries(snap?.by_line ?? {})
+    .map(([k,v]) => `${k}: ${v.total ?? 0}`).join(" · ") || "belum ada lini";
+  $("#stTotalSub").textContent = lines;
+  $("#stPub").textContent = t.published ?? "–";
+  $("#stFail").textContent = t.failed ?? "–";
+  const r = snap?.latest_recap;
+  $("#stRekap").textContent = r ? r.horizon_h + "j" : "–";
+  $("#stRekapSub").textContent = r ? fmtTime(r.at) : "belum ada rekap";
+  if (snap?.policy_mode) $("#modeTxt").textContent = snap.policy_mode;
+}
+
+function renderTickets(snap){
+  const tb = $("#ticketTbl tbody");
+  const rows = snap?.recent_events ?? [];   // ringkasan ringan dari snapshot
+  // snapshot tidak memuat semua tiket; gunakan manifest untuk karya
+  if (!rows.length){
+    tb.innerHTML = `<tr><td colspan="6" class="muted">Belum ada aktivitas.</td></tr>`;
+  }
+}
+
+function renderManifest(manifest){
+  const items = (manifest?.items ?? [])
+    .slice()
+    .sort((a,b) => String(b.published_at).localeCompare(String(a.published_at)));
+  $("#gcount").textContent = items.length + " karya";
+  const grid = $("#galleryGrid");
+  if (!items.length){
+    grid.innerHTML = `<div class="gcard"><div class="gimg"></div>
+      <div class="gbody"><div class="gtitle">Belum ada karya</div>
+      <div class="gmeta">Jalankan siklus pertama untuk mengisi galeri.</div></div></div>`;
+    return;
+  }
+  grid.innerHTML = items.map(it => {
+    const img = it.image || "";
+    const isQuote = it.line === "kartu_kutipan";
+    const desc = isQuote
+      ? `“${esc(it.quote || "")}” — ${esc(it.author || "")}`
+      : `${esc(it.headline || "")} · ${esc(it.sub || "")}`;
+    const files = (it.files ?? []).filter(f => f.endsWith(".svg"));
+    const dl = files.map(f =>
+      `<a class="btn ghost" href="${esc(f)}" download>SVG #${files.indexOf(f)+1}</a>`).join("");
+    return `<div class="gcard">
+      <div class="gimg">
+        <span class="gtag">${esc(it.line)}</span>
+        ${img ? `<img src="${esc(img)}" alt="${esc(it.title)}" loading="lazy">` : ""}
+      </div>
+      <div class="gbody">
+        <div class="gtitle">${esc(it.title)}</div>
+        <div class="gmeta">${desc}</div>
+        <div class="gmeta">tema: ${esc(it.theme)} · ${fmtTime(it.published_at)}</div>
+        <div class="gacts">
+          <a class="btn" href="${img ? esc(img) : "#"}" target="_blank" rel="noopener">Lihat PNG</a>
+          ${dl}
+        </div>
+      </div>
+    </div>`;
+  }).join("");
+}
+
+function renderDecisions(snap){
+  const r = snap?.latest_recap;
+  const ins = $("#insightBox"), prop = $("#proposalBox"), pl = $("#perlineBox");
+  if (!r){
+    ins.innerHTML = `<div class="skel">Belum ada rekap.</div>`;
+    prop.innerHTML = `<div class="skel">Belum ada usulan.</div>`;
+    pl.textContent = "–";
+    return;
+  }
+  ins.innerHTML = (r.insights ?? []).length
+    ? r.insights.map(i => `<div class="insight">${esc(i)}</div>`).join("")
+    : `<div class="muted">Tidak ada insight.</div>`;
+  prop.innerHTML = (r.proposals ?? []).length
+    ? r.proposals.map(p => `<div class="proposal">▸ ${esc(p)}</div>`).join("")
+    : `<div class="muted">Tidak ada usulan.</div>`;
+  const rows = Object.entries(r.per_line ?? {}).map(([ln, v]) =>
+    `${esc(ln)} — total ${v.total ?? 0}, terbit ${v.published ?? 0}, gagal ${v.failed ?? 0}`);
+  pl.innerHTML = rows.length ? rows.join("<br>") : "–";
+}
+
+function renderLedger(snap){
+  const ul = $("#ledgerList");
+  const es = snap?.recent_ledger ?? [];
+  ul.innerHTML = es.length ? es.map(e => {
+    const res = String(e.result ?? "");
+    const resCls = res === "ok" ? "res-ok" : (res === "gagal" ? "res-gagal" : "");
+    return `<li><span class="t">${fmtTime(e.at)}</span>
+      <span class="a">${esc(e.actor)}</span>
+      <span class="r">${esc(e.action)} ${e.subject ? "· " + esc(e.subject) : ""}
+        <span class="${resCls}">${res ? "· " + esc(res) : ""}</span></span></li>`;
+  }).join("") : `<li class="skel">Belum ada catatan.</li>`;
+}
+
+/* ---------- galeri tab tiket: pakai manifest sebagai sumber tabel ---------- */
+function fillTicketRows(manifest){
+  const tb = $("#ticketTbl tbody");
+  const items = (manifest?.items ?? []).slice()
+    .sort((a,b) => String(b.published_at).localeCompare(String(a.published_at)));
+  if (!items.length){
+    tb.innerHTML = `<tr><td colspan="6" class="muted">Belum ada tiket selesai.</td></tr>`;
+    return;
+  }
+  tb.innerHTML = items.map(it => `
+    <tr>
+      <td>${esc(it.ticket)}</td>
+      <td>${esc(it.line)}</td>
+      <td><span class="theme-pill">${esc(it.theme)}</span></td>
+      <td><span class="status published">published</span></td>
+      <td>–</td>
+      <td>${fmtTime(it.published_at)}</td>
+    </tr>`).join("");
+}
+
+/* ---------- init ---------- */
+(async () => {
+  let snap = null, manifest = null;
+  try { snap = await fetchJSON("snapshot.json"); } catch(e){}
+  try { manifest = await fetchJSON("manifest.json"); } catch(e){}
+  renderStats(snap, manifest);
+  renderManifest(manifest);
+  renderDecisions(snap);
+  renderLedger(snap);
+  fillTicketRows(manifest);
+  renderTickets(snap);
+  if (!snap && !manifest){
+    $("#galleryGrid").innerHTML =
+      `<div class="gcard"><div class="gimg"></div><div class="gbody">
+       <div class="gtitle">Data belum tersedia</div>
+       <div class="gmeta">snapshot.json / manifest.json belum ada. Jalankan siklus.</div>
+       </div></div>`;
+  }
+})();
+
+/* nav aktif mengikuti scroll */
+const links = [...document.querySelectorAll("nav a")];
+links.forEach(a => a.addEventListener("click", () => {
+  links.forEach(x => x.classList.remove("active"));
+  a.classList.add("active");
+}));
+</script>
+</body>
+</html>

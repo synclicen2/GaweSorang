@@ -72,7 +72,8 @@ class TestOrchestratorCycle(_DirCase):
         self.assertGreaterEqual(len(m["items"]), 1)
         for it in m["items"]:
             for f in it["files"]:
-                self.assertTrue(os.path.exists(f), f"berkas hilang: {f}")
+                fp = os.path.join(docs_dir(), f)
+                self.assertTrue(os.path.exists(fp), f"berkas hilang: {f}")
         snap = json.load(open(os.path.join(docs_dir(), "snapshot.json"),
                               encoding="utf-8"))
         self.assertEqual(snap["totals"]["tickets"], out1["created"])
@@ -132,7 +133,8 @@ class TestSnapshotIntegrity(_DirCase):
                   "files"):
             self.assertIn(k, it)
         self.assertTrue(it["image"].endswith(".png"))
-        self.assertTrue(os.path.exists(it["image"]))
+        self.assertFalse(os.path.isabs(it["image"]))  # relatif untuk Pages
+        self.assertTrue(os.path.exists(os.path.join(docs_dir(), it["image"])))
         snap = json.load(open(os.path.join(docs_dir(), "snapshot.json"),
                               encoding="utf-8"))
         for k in ("generated_at", "policy_mode", "totals",

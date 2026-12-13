@@ -133,6 +133,5 @@ class QuoteCardRecipe(LineRecipe):
             "title": brief.title, "theme": brief.theme,
             "quote": brief.extra.get("quote", ""),
             "author": brief.extra.get("author", ""),
-            "image": png,
-            "url": "",
+            "image": png, "url": "",
         }

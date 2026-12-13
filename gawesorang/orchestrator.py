@@ -145,6 +145,25 @@ class Orchestrator:
                 li["avg_score"] = t.score
             elif t.status == models.STATUS_FAILED:
                 li["failed"] += 1
+        # ringkas tiap tiket untuk papan konsol admin
+        ticket_rows = []
+        for t in tickets:
+            brief = (t.brief or {}) if isinstance(t.brief, dict) else {}
+            pub = (t.publication or {}) if isinstance(t.publication, dict) else {}
+            art = (t.artifact or {}) if isinstance(t.artifact, dict) else {}
+            files = art.get("files") or []
+            ticket_rows.append({
+                "id": t.id, "line": t.line, "status": t.status,
+                "created_at": t.created_at, "updated_at": t.updated_at,
+                "title": brief.get("title", ""), "theme": brief.get("theme", ""),
+                "recipe": brief.get("recipe", ""),
+                "keywords": brief.get("keywords", []),
+                "files": [f.get("path", "") for f in files
+                          if isinstance(f, dict)],
+                "url": pub.get("url", ""),
+                "score": t.score, "note": t.note,
+            })
+
         snap = {
             "generated_at": models._now(),
             "policy_mode": self.policy.get("orchestrator.mode"),
@@ -157,6 +176,19 @@ class Orchestrator:
                               if t.status == models.STATUS_FAILED),
             },
             "by_line": by_line,
+            "tickets": ticket_rows,
+            "policy": {
+                "mode": self.policy.get("orchestrator.mode"),
+                "batch_size": self.policy.get("orchestrator.batch_size"),
+                "approval_gate": self.policy.get("orchestrator.approval_gate"),
+                "lines": self.policy.get("lines", []),
+                "workers": self.policy.get("workers", {}),
+                "roles": self.policy.get("roles", {}),
+                "models": {
+                    "primary": self.policy.get("ai.primary_model", ""),
+                    "fallbacks": self.policy.get("ai.fallback_models", []),
+                },
+            },
             "latest_recap": recap.to_dict() if recap else None,
             "recent_ledger": self.ledger.entries(limit=12),
             "recent_events": self.state.recent_events(12),

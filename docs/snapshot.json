@@ -1,17 +1,32 @@
 {
+<<<<<<< HEAD
   "generated_at": "2026-12-13T11:15:16Z",
   "policy_mode": "autopilot",
   "totals": {
     "tickets": 14,
     "published": 14,
+=======
+  "generated_at": "2026-12-13T11:20:56Z",
+  "policy_mode": "autopilot",
+  "totals": {
+    "tickets": 13,
+    "published": 13,
+>>>>>>> 9b5fcec (konsol v2: struktur organisasi, dialog inisiasi manajer (inputs dispatch), 4 tahap+worker, papan tiket; autopilot menerima inputs lines+note)
     "failed": 0
   },
   "by_line": {
     "kartu_kutipan": {
+<<<<<<< HEAD
       "total": 10,
       "published": 0,
       "failed": 0,
       "evaluated": 10,
+=======
+      "total": 9,
+      "published": 0,
+      "failed": 0,
+      "evaluated": 9,
+>>>>>>> 9b5fcec (konsol v2: struktur organisasi, dialog inisiasi manajer (inputs dispatch), 4 tahap+worker, papan tiket; autopilot menerima inputs lines+note)
       "avg_score": 80.0
     },
     "template_desain": {
@@ -22,20 +37,408 @@
       "avg_score": 80.0
     }
   },
+  "tickets": [
+    {
+      "id": "kartu_kutipan-12130929212",
+      "line": "kartu_kutipan",
+      "status": "evaluated",
+      "created_at": "2026-12-13T09:29:00Z",
+      "updated_at": "2026-12-13T09:29:01Z",
+      "title": "Kartu Kutipan: Belajar",
+      "theme": "belajar",
+      "recipe": "quote_card_v1",
+      "keywords": [
+        "belajar",
+        "kutipan",
+        "motivasi"
+      ],
+      "files": [
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12130929212.png",
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12130929212.svg"
+      ],
+      "url": "https://synclicen2.github.io/GaweSorang/",
+      "score": 80.0,
+      "note": ""
+    },
+    {
+      "id": "kartu_kutipan-12130929298",
+      "line": "kartu_kutipan",
+      "status": "evaluated",
+      "created_at": "2026-12-13T09:29:00Z",
+      "updated_at": "2026-12-13T09:29:01Z",
+      "title": "Kartu Kutipan: Kesabaran",
+      "theme": "kesabaran",
+      "recipe": "quote_card_v1",
+      "keywords": [
+        "kesabaran",
+        "kutipan",
+        "motivasi"
+      ],
+      "files": [
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12130929298.png",
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12130929298.svg"
+      ],
+      "url": "https://synclicen2.github.io/GaweSorang/",
+      "score": 80.0,
+      "note": ""
+    },
+    {
+      "id": "template_desain-12130929655",
+      "line": "template_desain",
+      "status": "evaluated",
+      "created_at": "2026-12-13T09:29:00Z",
+      "updated_at": "2026-12-13T09:29:01Z",
+      "title": "Template Tips #1",
+      "theme": "tips",
+      "recipe": "design_template_v1",
+      "keywords": [
+        "tips",
+        "template",
+        "desain"
+      ],
+      "files": [
+        "docs/gallery/template_desain/template_desain-12130929655-feed0.png",
+        "docs/gallery/template_desain/template_desain-12130929655-feed0.svg",
+        "docs/gallery/template_desain/template_desain-12130929655-feed1.png",
+        "docs/gallery/template_desain/template_desain-12130929655-feed1.svg",
+        "docs/gallery/template_desain/template_desain-12130929655-feed2.png",
+        "docs/gallery/template_desain/template_desain-12130929655-feed2.svg",
+        "docs/gallery/template_desain/template_desain-12130929655-story0.png",
+        "docs/gallery/template_desain/template_desain-12130929655-story0.svg",
+        "docs/gallery/template_desain/template_desain-12130929655-story1.png",
+        "docs/gallery/template_desain/template_desain-12130929655-story1.svg"
+      ],
+      "url": "https://synclicen2.github.io/GaweSorang/",
+      "score": 80.0,
+      "note": ""
+    },
+    {
+      "id": "template_desain-12130929725",
+      "line": "template_desain",
+      "status": "evaluated",
+      "created_at": "2026-12-13T09:29:00Z",
+      "updated_at": "2026-12-13T09:29:01Z",
+      "title": "Template Pengumuman #2",
+      "theme": "pengumuman",
+      "recipe": "design_template_v1",
+      "keywords": [
+        "pengumuman",
+        "template",
+        "desain"
+      ],
+      "files": [
+        "docs/gallery/template_desain/template_desain-12130929725-feed0.png",
+        "docs/gallery/template_desain/template_desain-12130929725-feed0.svg",
+        "docs/gallery/template_desain/template_desain-12130929725-feed1.png",
+        "docs/gallery/template_desain/template_desain-12130929725-feed1.svg",
+        "docs/gallery/template_desain/template_desain-12130929725-feed2.png",
+        "docs/gallery/template_desain/template_desain-12130929725-feed2.svg",
+        "docs/gallery/template_desain/template_desain-12130929725-story0.png",
+        "docs/gallery/template_desain/template_desain-12130929725-story0.svg",
+        "docs/gallery/template_desain/template_desain-12130929725-story1.png",
+        "docs/gallery/template_desain/template_desain-12130929725-story1.svg"
+      ],
+      "url": "https://synclicen2.github.io/GaweSorang/",
+      "score": 80.0,
+      "note": ""
+    },
+    {
+      "id": "kartu_kutipan-12130930508",
+      "line": "kartu_kutipan",
+      "status": "evaluated",
+      "created_at": "2026-12-13T09:30:08Z",
+      "updated_at": "2026-12-13T09:30:09Z",
+      "title": "Kartu Kutipan: Fokus",
+      "theme": "fokus",
+      "recipe": "quote_card_v1",
+      "keywords": [
+        "fokus",
+        "kutipan",
+        "motivasi"
+      ],
+      "files": [
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12130930508.png",
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12130930508.svg"
+      ],
+      "url": "https://synclicen2.github.io/GaweSorang/",
+      "score": 80.0,
+      "note": ""
+    },
+    {
+      "id": "kartu_kutipan-12130930163",
+      "line": "kartu_kutipan",
+      "status": "evaluated",
+      "created_at": "2026-12-13T09:30:08Z",
+      "updated_at": "2026-12-13T09:30:09Z",
+      "title": "Kartu Kutipan: Kerja Keras",
+      "theme": "kerja keras",
+      "recipe": "quote_card_v1",
+      "keywords": [
+        "kerja keras",
+        "kutipan",
+        "motivasi"
+      ],
+      "files": [
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12130930163.png",
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12130930163.svg"
+      ],
+      "url": "https://synclicen2.github.io/GaweSorang/",
+      "score": 80.0,
+      "note": ""
+    },
+    {
+      "id": "template_desain-12130930955",
+      "line": "template_desain",
+      "status": "evaluated",
+      "created_at": "2026-12-13T09:30:08Z",
+      "updated_at": "2026-12-13T09:30:09Z",
+      "title": "Template Promo #2",
+      "theme": "promo",
+      "recipe": "design_template_v1",
+      "keywords": [
+        "promo",
+        "template",
+        "desain"
+      ],
+      "files": [
+        "docs/gallery/template_desain/template_desain-12130930955-feed0.png",
+        "docs/gallery/template_desain/template_desain-12130930955-feed0.svg",
+        "docs/gallery/template_desain/template_desain-12130930955-feed1.png",
+        "docs/gallery/template_desain/template_desain-12130930955-feed1.svg",
+        "docs/gallery/template_desain/template_desain-12130930955-feed2.png",
+        "docs/gallery/template_desain/template_desain-12130930955-feed2.svg",
+        "docs/gallery/template_desain/template_desain-12130930955-story0.png",
+        "docs/gallery/template_desain/template_desain-12130930955-story0.svg",
+        "docs/gallery/template_desain/template_desain-12130930955-story1.png",
+        "docs/gallery/template_desain/template_desain-12130930955-story1.svg"
+      ],
+      "url": "https://synclicen2.github.io/GaweSorang/",
+      "score": 80.0,
+      "note": ""
+    },
+    {
+      "id": "template_desain-12130930460",
+      "line": "template_desain",
+      "status": "evaluated",
+      "created_at": "2026-12-13T09:30:08Z",
+      "updated_at": "2026-12-13T09:30:09Z",
+      "title": "Template Promo #1",
+      "theme": "promo",
+      "recipe": "design_template_v1",
+      "keywords": [
+        "promo",
+        "template",
+        "desain"
+      ],
+      "files": [
+        "docs/gallery/template_desain/template_desain-12130930460-feed0.png",
+        "docs/gallery/template_desain/template_desain-12130930460-feed0.svg",
+        "docs/gallery/template_desain/template_desain-12130930460-feed1.png",
+        "docs/gallery/template_desain/template_desain-12130930460-feed1.svg",
+        "docs/gallery/template_desain/template_desain-12130930460-feed2.png",
+        "docs/gallery/template_desain/template_desain-12130930460-feed2.svg",
+        "docs/gallery/template_desain/template_desain-12130930460-story0.png",
+        "docs/gallery/template_desain/template_desain-12130930460-story0.svg",
+        "docs/gallery/template_desain/template_desain-12130930460-story1.png",
+        "docs/gallery/template_desain/template_desain-12130930460-story1.svg"
+      ],
+      "url": "https://synclicen2.github.io/GaweSorang/",
+      "score": 80.0,
+      "note": ""
+    },
+    {
+      "id": "kartu_kutipan-12130930922",
+      "line": "kartu_kutipan",
+      "status": "evaluated",
+      "created_at": "2026-12-13T09:30:09Z",
+      "updated_at": "2026-12-13T09:30:09Z",
+      "title": "Kartu Kutipan: Keberanian",
+      "theme": "keberanian",
+      "recipe": "quote_card_v1",
+      "keywords": [
+        "keberanian",
+        "kutipan",
+        "motivasi"
+      ],
+      "files": [
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12130930922.png",
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12130930922.svg"
+      ],
+      "url": "https://synclicen2.github.io/GaweSorang/",
+      "score": 80.0,
+      "note": ""
+    },
+    {
+      "id": "kartu_kutipan-12130930927",
+      "line": "kartu_kutipan",
+      "status": "evaluated",
+      "created_at": "2026-12-13T09:30:09Z",
+      "updated_at": "2026-12-13T09:30:09Z",
+      "title": "Kartu Kutipan: Disiplin",
+      "theme": "disiplin",
+      "recipe": "quote_card_v1",
+      "keywords": [
+        "disiplin",
+        "kutipan",
+        "motivasi"
+      ],
+      "files": [
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12130930927.png",
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12130930927.svg"
+      ],
+      "url": "https://synclicen2.github.io/GaweSorang/",
+      "score": 80.0,
+      "note": ""
+    },
+    {
+      "id": "kartu_kutipan-12130931108",
+      "line": "kartu_kutipan",
+      "status": "evaluated",
+      "created_at": "2026-12-13T09:31:24Z",
+      "updated_at": "2026-12-13T09:31:27Z",
+      "title": "Kartu Kutipan: Kemajuan",
+      "theme": "kemajuan",
+      "recipe": "quote_card_v1",
+      "keywords": [
+        "kemajuan",
+        "kutipan",
+        "motivasi"
+      ],
+      "files": [
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12130931108.png",
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12130931108.svg"
+      ],
+      "url": "https://synclicen2.github.io/GaweSorang/",
+      "score": 80.0,
+      "note": ""
+    },
+    {
+      "id": "kartu_kutipan-12131105927",
+      "line": "kartu_kutipan",
+      "status": "evaluated",
+      "created_at": "2026-12-13T11:05:37Z",
+      "updated_at": "2026-12-13T11:05:43Z",
+      "title": "Kartu Kutipan: Konsistensi",
+      "theme": "konsistensi",
+      "recipe": "quote_card_v1",
+      "keywords": [
+        "konsistensi",
+        "kutipan",
+        "motivasi"
+      ],
+      "files": [
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12131105927.png",
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12131105927.svg"
+      ],
+      "url": "https://synclicen2.github.io/GaweSorang/",
+      "score": 80.0,
+      "note": ""
+    },
+    {
+      "id": "kartu_kutipan-12131120347",
+      "line": "kartu_kutipan",
+      "status": "evaluated",
+      "created_at": "2026-12-13T11:20:55Z",
+      "updated_at": "2026-12-13T11:20:56Z",
+      "title": "Kartu Kutipan: Fokus",
+      "theme": "fokus",
+      "recipe": "quote_card_v1",
+      "keywords": [
+        "fokus",
+        "kutipan",
+        "motivasi"
+      ],
+      "files": [
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12131120347.png",
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12131120347.svg"
+      ],
+      "url": "https://synclicen2.github.io/GaweSorang/",
+      "score": 80.0,
+      "note": ""
+    }
+  ],
+  "policy": {
+    "mode": "autopilot",
+    "batch_size": 2,
+    "approval_gate": null,
+    "lines": [
+      "kartu_kutipan",
+      "template_desain"
+    ],
+    "workers": {
+      "preproduction": {
+        "enabled": true,
+        "provider": "github-models"
+      },
+      "production": {
+        "enabled": true,
+        "provider": "cairosvg"
+      },
+      "publication": {
+        "enabled": true,
+        "provider": "pages"
+      },
+      "evaluation": {
+        "enabled": true,
+        "provider": "traffic+ai"
+      }
+    },
+    "roles": {
+      "admin": [
+        "*"
+      ],
+      "orchestrator": [
+        "ticket.create",
+        "ticket.update",
+        "worker.dispatch",
+        "policy.read",
+        "recap.read",
+        "line.enable",
+        "line.disable"
+      ],
+      "worker": [
+        "ticket.read",
+        "ticket.update",
+        "recap.read"
+      ]
+    },
+    "models": {
+      "primary": "openai/gpt-4.1",
+      "fallbacks": [
+        "deepseek/DeepSeek-V3-0324",
+        "meta/Llama-4-Scout-17B-16E-Instruct",
+        "microsoft/Phi-4"
+      ]
+    }
+  },
   "latest_recap": {
+<<<<<<< HEAD
     "id": "R-12131115",
     "at": "2026-12-13T11:15:16Z",
     "horizon_h": 12,
     "totals": {
       "tickets_total": 14,
       "published_24h": 2,
+=======
+    "id": "R-12131120",
+    "at": "2026-12-13T11:20:56Z",
+    "horizon_h": 12,
+    "totals": {
+      "tickets_total": 13,
+      "published_24h": 1,
+>>>>>>> 9b5fcec (konsol v2: struktur organisasi, dialog inisiasi manajer (inputs dispatch), 4 tahap+worker, papan tiket; autopilot menerima inputs lines+note)
       "failed_24h": 0,
       "avg_score": 80.0
     },
     "per_line": {
       "kartu_kutipan": {
+<<<<<<< HEAD
         "total": 10,
         "published": 2,
+=======
+        "total": 9,
+        "published": 1,
+>>>>>>> 9b5fcec (konsol v2: struktur organisasi, dialog inisiasi manajer (inputs dispatch), 4 tahap+worker, papan tiket; autopilot menerima inputs lines+note)
         "failed": 0,
         "themes": [
           "belajar",
@@ -46,8 +449,12 @@
           "disiplin",
           "kemajuan",
           "konsistensi",
+<<<<<<< HEAD
           "fokus",
           "belajar"
+=======
+          "fokus"
+>>>>>>> 9b5fcec (konsol v2: struktur organisasi, dialog inisiasi manajer (inputs dispatch), 4 tahap+worker, papan tiket; autopilot menerima inputs lines+note)
         ]
       },
       "template_desain": {
@@ -71,6 +478,7 @@
   },
   "recent_ledger": [
     {
+<<<<<<< HEAD
       "at": "2026-12-13T11:05:43Z",
       "actor": "orchestrator",
       "action": "cycle.end",
@@ -186,6 +594,9 @@
     },
     {
       "at": "2026-12-13T11:15:16Z",
+=======
+      "at": "2026-12-13T11:05:40Z",
+>>>>>>> 9b5fcec (konsol v2: struktur organisasi, dialog inisiasi manajer (inputs dispatch), 4 tahap+worker, papan tiket; autopilot menerima inputs lines+note)
       "actor": "orchestrator",
       "action": "dispatch",
       "subject": "",
@@ -220,11 +631,125 @@
           "Pertahankan ritme publikasi berkala."
         ]
       }
+    },
+    {
+      "at": "2026-12-13T11:05:43Z",
+      "actor": "orchestrator",
+      "action": "cycle.end",
+      "subject": "",
+      "result": "ok",
+      "detail": {
+        "terbit": 1,
+        "menunggu": 0,
+        "gagal": 0,
+        "tiket": 1
+      }
+    },
+    {
+      "at": "2026-12-13T11:20:55Z",
+      "actor": "orchestrator",
+      "action": "cycle.start",
+      "subject": "",
+      "result": "mulai",
+      "detail": {}
+    },
+    {
+      "at": "2026-12-13T11:20:55Z",
+      "actor": "worker.preproduksi",
+      "action": "brief",
+      "subject": "kartu_kutipan-12131120347",
+      "result": "ok",
+      "detail": {
+        "tema": "fokus"
+      }
+    },
+    {
+      "at": "2026-12-13T11:20:55Z",
+      "actor": "orchestrator",
+      "action": "initiate",
+      "subject": "",
+      "result": "ok",
+      "detail": {
+        "tiket": [
+          "kartu_kutipan-12131120347"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-13T11:20:56Z",
+      "actor": "worker.produksi",
+      "action": "produce",
+      "subject": "kartu_kutipan-12131120347",
+      "result": "ok",
+      "detail": {
+        "berkas": [
+          "docs/gallery/kartu_kutipan/kartu_kutipan-12131120347.png",
+          "docs/gallery/kartu_kutipan/kartu_kutipan-12131120347.svg"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-13T11:20:56Z",
+      "actor": "worker.publikasi",
+      "action": "publish",
+      "subject": "kartu_kutipan-12131120347",
+      "result": "ok",
+      "detail": {
+        "kanal": [
+          "gallery",
+          "manifest"
+        ],
+        "berkas": [
+          "gallery/kartu_kutipan/kartu_kutipan-12131120347.png",
+          "gallery/kartu_kutipan/kartu_kutipan-12131120347.svg"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-13T11:20:56Z",
+      "actor": "orchestrator",
+      "action": "dispatch",
+      "subject": "",
+      "result": "ok",
+      "detail": {
+        "terbit": 1,
+        "tunda": 0,
+        "gagal": 0
+      }
+    },
+    {
+      "at": "2026-12-13T11:20:56Z",
+      "actor": "worker.evaluasi",
+      "action": "evaluate",
+      "subject": "R-12131120",
+      "result": "ok",
+      "detail": {
+        "published_24h": 1,
+        "usulan": [
+          "Pertahankan ritme publikasi berkala."
+        ]
+      }
+    },
+    {
+      "at": "2026-12-13T11:20:56Z",
+      "actor": "orchestrator",
+      "action": "recap",
+      "subject": "R-12131120",
+      "result": "ok",
+      "detail": {
+        "usulan": [
+          "Pertahankan ritme publikasi berkala."
+        ]
+      }
     }
   ],
   "recent_events": [
     {
+<<<<<<< HEAD
       "at": "2026-12-13T11:15:15Z",
+=======
+      "at": "2026-12-13T11:20:55Z",
+>>>>>>> 9b5fcec (konsol v2: struktur organisasi, dialog inisiasi manajer (inputs dispatch), 4 tahap+worker, papan tiket; autopilot menerima inputs lines+note)
       "kind": "cycle.start",
       "ticket": null,
       "worker": "orchestrator",

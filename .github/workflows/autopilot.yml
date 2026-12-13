@@ -3,7 +3,18 @@ name: Autopilot GaweSorang
 on:
   schedule:
     - cron: "17 1,13 * * *"   # 01:17 & 13:17 UTC tiap hari
-  workflow_dispatch: {}        # trigger manual dari tab Actions
+  workflow_dispatch:          # trigger manual (konsol admin / tab Actions)
+    inputs:
+      lines:
+        description: "Lini aktif (koma); kosong = semua di policy"
+        required: false
+        default: ""
+        type: string
+      note:
+        description: "Catatan manajer (opsional)"
+        required: false
+        default: ""
+        type: string
 
 permissions:
   contents: write              # untuk commit & push hasil siklus
@@ -39,8 +50,15 @@ jobs:
       - name: Jalankan satu siklus pabrik
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GS_LINES: ${{ github.event.inputs.lines }}
         run: |
-          python -m gawesorang cycle
+          ARGS=""
+          if [ -n "$GS_LINES" ]; then ARGS="--lines $GS_LINES"; fi
+          python -m gawesorang cycle $ARGS
+
+      - name: Catat catatan manajer (jika ada)
+        if: ${{ github.event.inputs.note != '' }}
+        run: echo "Catatan manajer: ${{ github.event.inputs.note }}" >> $GITHUB_STEP_SUMMARY
 
       - name: Commit & push hasil siklus
         run: |

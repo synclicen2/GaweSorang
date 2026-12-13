@@ -196,6 +196,70 @@ console.log("LOGOUT:", r3.status, (r3.headers.get("Set-Cookie") || "").includes(
     check("noauth-redirect", ok_noauth, out3)
     check("logout-clear", "LOGOUT: 200 true" in out3, out3)
 
+    # ---- 4. konsol v2: struktur, dialog, api/run dengan inputs ----
+    js4 = r"""
+(async () => {
+const { handler, mkReq } = globalThis.__test;
+const env = {
+  ADMIN_PASSWORD_SHA256: "%SHA%", ADMIN_PASSWORD_SALT: "%SALT%",
+  SESSION_SECRET: "%SESS%", GITHUB_TOKEN: "token-dummy",
+};
+// login untuk sesi
+let r = await handler.fetch(mkReq("/api/login", {method:"POST",
+  headers:{"Content-Type":"application/json","CF-Connecting-IP":"3.3.3.3"},
+  body: JSON.stringify({password:"rahasia-123"})}), env, {});
+const ck = (r.headers.get("Set-Cookie")||"").split(";")[0];
+r = await handler.fetch(mkReq("/console", {headers:{Cookie: ck}}), env, {});
+const h = await r.text();
+// struktur organisasi
+console.log("ORG-MANAGER:", h.includes("Manajer Orkestrator"), h.includes("MANAJER"));
+console.log("ORG-WORKERS:", h.includes("worker.preproduksi"), h.includes("worker.produksi"), h.includes("worker.publikasi"), h.includes("worker.evaluasi"));
+console.log("ORG-ADMIN:", h.includes("Admin — synclicen2"));
+// alur produksi + tahap
+console.log("FLOW-STAGES:", h.includes("TAHAP 1"), h.includes("TAHAP 4"), h.includes("Pre-Produksi"), h.includes("Evaluasi"));
+console.log("FLOW-OUTS:", h.includes("BRIEF"), h.includes("ARTEFAK"), h.includes("REKAMAN"), h.includes("REKAP"));
+// dialog inisiasi
+console.log("DLG:", h.includes("Inisiasi Siklus oleh Manajer"), h.includes('id="lineChecks"'), h.includes('id="mnote"'));
+// papan tiket & aktivitas & rekap
+console.log("BOARD:", h.includes('id="boardGrid"'));
+console.log("ACT:", h.includes('id="actBody"'), h.includes("Aktivitas Terkini"));
+console.log("RECAP:", h.includes('id="insights"'), h.includes('id="proposals"'));
+// /api/run dengan inputs (stub fetch global menangkap dispatch)
+let dispatched = null;
+globalThis.fetch = async (url, init) => {
+  if (String(url).includes("/dispatches")) { dispatched = JSON.parse(init.body); return { ok:true, status:204, text: async()=>"" }; }
+  return { ok:true, status:200, json: async()=>({workflow_runs:[]}) };
+};
+r = await handler.fetch(mkReq("/api/run", {method:"POST",
+  headers:{"X-Requested-With":"XMLHttpRequest", Cookie: ck, "Content-Type":"application/json"},
+  body: JSON.stringify({ref:"main", inputs:{lines:"kartu_kutipan", note:"fokus disiplin"}})}), env, {});
+const d = await r.json();
+console.log("RUN-DISPATCH:", r.status, d.ok, JSON.stringify(dispatched));
+// input tak dikenal dibuang
+r = await handler.fetch(mkReq("/api/run", {method:"POST",
+  headers:{"X-Requested-With":"XMLHttpRequest", Cookie: ck, "Content-Type":"application/json"},
+  body: JSON.stringify({ref:"main", inputs:{lines:"x", note:"y", evil:"rm -rf"}})}), env, {});
+console.log("RUN-ALLOWLIST:", JSON.stringify(dispatched));
+})();"""
+    js4 = (js4.replace("%SHA%", sha_hex(salt + "rahasia-123"))
+              .replace("%SALT%", salt).replace("%SESS%", sess))
+    ok4, out4 = run_node_test(js4)
+    print("\n=== Uji 4: konsol v2 (struktur, dialog, dispatch inputs) ===")
+    print(out4.strip())
+    check("org-manager", "ORG-MANAGER: true true" in out4, out4)
+    check("org-4workers", "ORG-WORKERS: true true true true" in out4, out4)
+    check("org-admin", "ORG-ADMIN: true" in out4, out4)
+    check("flow-4stages", "FLOW-STAGES: true true true true" in out4, out4)
+    check("flow-outs", "FLOW-OUTS: true true true true" in out4, out4)
+    check("dialog-inisiasi", "DLG: true true true" in out4, out4)
+    check("board-ada", "BOARD: true" in out4, out4)
+    check("aktivitas-ada", "ACT: true true" in out4, out4)
+    check("rekap-ada", "RECAP: true true" in out4, out4)
+    ok_disp = 'RUN-DISPATCH: 200 true {"ref":"main","inputs":{"lines":"kartu_kutipan","note":"fokus disiplin"}}' in out4
+    check("dispatch-inputs", ok_disp, out4)
+    seg = out4.split("RUN-ALLOWLIST:")[1] if "RUN-ALLOWLIST:" in out4 else ""
+    check("dispatch-allowlist", '"evil"' not in seg, out4)
+
     # ---- ringkasan ----
     print("\n" + "=" * 56)
     print("RINGKASAN UJI WORKER")

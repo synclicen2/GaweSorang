@@ -239,6 +239,7 @@
       "theme": "fokus",
       "quote": "Tongkat kayu dan tongkat besi keduanya jadi besar kalau diarahkan",
       "author": "GaweSorang",
+<<<<<<< HEAD
       "image": "gallery/kartu_kutipan/kartu_kutipan-12131115803.png",
       "url": "",
       "ticket": "kartu_kutipan-12131115803",
@@ -262,6 +263,15 @@
       "files": [
         "gallery/kartu_kutipan/kartu_kutipan-12131115960.png",
         "gallery/kartu_kutipan/kartu_kutipan-12131115960.svg"
+=======
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12131120347.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12131120347",
+      "published_at": "2026-12-13T11:20:56Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12131120347.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12131120347.svg"
+>>>>>>> 9b5fcec (konsol v2: struktur organisasi, dialog inisiasi manajer (inputs dispatch), 4 tahap+worker, papan tiket; autopilot menerima inputs lines+note)
       ]
     }
   ]

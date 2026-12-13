@@ -30,8 +30,9 @@ class QuoteCardRecipe(LineRecipe):
     def offline_items(self, n: int) -> List[Dict]:
         from ..ai import _OFFLINE_TOPICS
         import random
+        k = min(n, len(_OFFLINE_TOPICS))
         out = []
-        for theme, quote in _OFFLINE_TOPICS[:n]:
+        for theme, quote in random.sample(_OFFLINE_TOPICS, k=k):
             pal = dict(random.choice(PALETTES))
             out.append({
                 "title": f"Kartu Kutipan: {theme.title()}",

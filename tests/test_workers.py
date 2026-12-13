@@ -96,6 +96,50 @@ class TestAIClientOffline(WorkerCase):
             if old is not None:
                 os.environ["GITHUB_TOKEN"] = old
 
+    def test_stub_textplain_falls_back(self):
+        """Endpoint menjawab teks polos 'OK' (bukan JSON chat):
+        complete() harus None dan ask_json jatuh ke offline."""
+        import threading
+        from http.server import HTTPServer, BaseHTTPRequestHandler
+        import os
+
+        class Stub(BaseHTTPRequestHandler):
+            def do_POST(self):
+                self.rfile.read(int(self.headers.get("Content-Length", 0)))
+                body = b"OK\r\n"          # teks polos, bukan JSON
+                self.send_response(200)
+                self.send_header("Content-Type", "text/plain")
+                self.send_header("Content-Length", str(len(body)))
+                self.end_headers()
+                self.wfile.write(body)
+
+            def log_message(self, *a):
+                pass
+
+        srv = HTTPServer(("127.0.0.1", 0), Stub)
+        port = srv.server_address[1]
+        th = threading.Thread(target=srv.serve_forever, daemon=True)
+        th.start()
+        old_tok = os.environ.get("GITHUB_TOKEN")
+        os.environ["GITHUB_TOKEN"] = "stub-token"
+        old_base = self.policy.data["ai"].get("base_url")
+        try:
+            self.policy.data["ai"]["base_url"] = f"http://127.0.0.1:{port}"
+            ai = AIClient(self.policy)
+            self.assertEqual(
+                ai.complete([{"role": "user", "content": "tes"}]), None)
+            out = ai.ask_json("buat item",
+                              lambda: offline_brief("dummy", 1))
+            self.assertIn("items", out)  # fallback offline aktif
+        finally:
+            srv.shutdown()
+            if old_tok is not None:
+                os.environ["GITHUB_TOKEN"] = old_tok
+            else:
+                os.environ.pop("GITHUB_TOKEN", None)
+            if old_base:
+                self.policy.data["ai"]["base_url"] = old_base
+
 
 class TestPreProduction(WorkerCase):
     def test_offline_brief_flow(self):

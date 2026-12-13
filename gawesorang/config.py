@@ -17,10 +17,16 @@ def repo_root() -> str:
 
 
 def data_dir() -> str:
+    env = os.environ.get("GAWE_DATA_DIR")
+    if env:
+        return env
     return os.path.join(ROOT, "data")
 
 
 def docs_dir() -> str:
+    env = os.environ.get("GAWE_DOCS_DIR")
+    if env:
+        return env
     return os.path.join(ROOT, "docs")
 
 

@@ -43,7 +43,7 @@ class DesignTemplateRecipe(LineRecipe):
         import random
         out = []
         for i in range(n):
-            b = base[i % len(base)]
+            b = random.choice(base)
             pal = dict(random.choice(PALETTES))
             out.append({
                 "title": f"Template {b['purpose'].title()} #{i+1}",

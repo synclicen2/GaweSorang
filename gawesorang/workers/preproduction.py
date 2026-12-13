@@ -14,6 +14,25 @@ from .base import Worker
 from ..recipes import get
 
 
+def _draw_offline(recipe, n: int, avoid: List[str],
+                   max_rounds: int = 4) -> List[Dict]:
+    """Unduh item offline berulang sampai cukup yang lolos avoid."""
+    out: List[Dict] = []
+    for _ in range(max_rounds):
+        need = n - len(out)
+        if need <= 0:
+            break
+        items = recipe.offline_items(need) or []
+        for it in items:
+            theme = str(it.get("theme", "")).strip().lower()
+            if theme and theme in avoid:
+                continue
+            out.append(it)
+            if len(out) >= n:
+                break
+    return out[:n]
+
+
 class PreProductionWorker(Worker):
     name = "worker.preproduksi"
 
@@ -39,8 +58,8 @@ class PreProductionWorker(Worker):
             if not isinstance(briefs, list):
                 briefs = []
         else:
-            # tanpa jaringan/token: generator offline resep
-            briefs = recipe.offline_items(n) or []
+            # tanpa jaringan/token: generator offline resep (sadari avoid)
+            briefs = _draw_offline(recipe, n, avoid)
 
         # terapkan hindari tema lalu normalisasi
         for it in briefs:

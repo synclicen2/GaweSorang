@@ -62,6 +62,54 @@ def cmd_approve(args):
     sys.exit(0 if ok else 1)
 
 
+def cmd_rebuild(args):
+    """Bangun ulang docs/manifest.json + snapshot.json dari state.db.
+
+    Pemulihan admin: manifest bisa dibangun ulang kapan pun karena
+    sumber kebenaran (tiket + brief + artefak) tersimpan di state.
+    """
+    policy, state, ledger, rbac = _boot()
+    from . import models
+    from .recipes import get as get_recipe
+    from .workers.publication import _rel_to_docs
+    import os
+    from .config import docs_dir
+
+    items = []
+    for t in state.all_tickets():
+        if t.status not in (models.STATUS_PUBLISHED, models.STATUS_EVALUATED):
+            continue
+        if not (t.brief and t.artifact):
+            continue
+        brief = models.Brief.from_dict(t.brief)
+        art = models.Artifact.from_dict(t.artifact)
+        # lewati tiket yang berkasnya sudah tidak ada di galeri
+        if not all(os.path.exists(os.path.join(docs_dir(),
+                                               _rel_to_docs(f["path"])))
+                   for f in art.files):
+            continue
+        entry = get_recipe(t.line).summary(brief, art)
+        entry["ticket"] = t.id
+        entry["published_at"] = (t.publication or {}).get(
+            "published_at", t.updated_at)
+        entry["files"] = [_rel_to_docs(f["path"]) for f in art.files]
+        if entry.get("image"):
+            entry["image"] = _rel_to_docs(entry["image"])
+        items.append(entry)
+    items.sort(key=lambda x: x.get("published_at", ""))
+
+    import json
+    from .config import docs_dir as _d
+    os.makedirs(_d(), exist_ok=True)
+    with open(os.path.join(_d(), "manifest.json"), "w", encoding="utf-8") as f:
+        json.dump({"items": items}, f, indent=2, ensure_ascii=False)
+
+    orch = Orchestrator(policy, state, ledger, rbac)
+    orch.write_snapshot()
+    print(f"rebuild selesai: {len(items)} entri manifest dipulihkan")
+    state.close()
+
+
 def main(argv=None):
     import argparse
     p = argparse.ArgumentParser(prog="gawesorang")
@@ -78,6 +126,10 @@ def main(argv=None):
     a = sub.add_parser("approve", help="setujui tiket menunggu (assisted)")
     a.add_argument("ticket")
     a.set_defaults(fn=cmd_approve)
+
+    rb = sub.add_parser("rebuild",
+                        help="pulihkan manifest+snapshot dari state.db")
+    rb.set_defaults(fn=cmd_rebuild)
 
     args = p.parse_args(argv)
     args.fn(args)

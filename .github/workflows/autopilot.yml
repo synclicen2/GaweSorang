@@ -33,6 +33,9 @@ jobs:
       - name: Uji unit sebelum siklus
         run: python -m unittest discover -s tests -v
 
+      - name: Pulihkan manifest dari state (idempoten)
+        run: python -m gawesorang rebuild
+
       - name: Jalankan satu siklus pabrik
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

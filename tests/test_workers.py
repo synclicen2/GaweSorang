@@ -51,32 +51,26 @@ class DummyRecipe(LineRecipe):
 
 
 class WorkerCase(unittest.TestCase):
+    """Isolasi penuh via env override — TIDAK menyentuh repo asli."""
+
     def setUp(self):
-        self.tmp = tempfile.TemporaryDirectory()
+        from gawesorang.recipes import register, reset
+        reset()
         register(DummyRecipe())
+        self.tmp = tempfile.TemporaryDirectory()
+        os.environ["GAWE_DATA_DIR"] = os.path.join(self.tmp.name, "data")
+        os.environ["GAWE_DOCS_DIR"] = os.path.join(self.tmp.name, "docs")
         self.policy = Policy()
-        self.state = StateDB(path=os.path.join(self.tmp.name, "state.db"))
-        self.ledger = Ledger(path=os.path.join(self.tmp.name, "ledger.jsonl"))
+        self.state = StateDB()               # -> tmp/data/state.db
+        self.ledger = Ledger()               # -> tmp/data/ledger.jsonl
         self.rbac = RBAC(self.policy)
-        # gallery dir dipakai worker produksi via config.gallery_dir();
-        # kita biarkan default repo docs/gallery — dibersihkan di tearDown
 
     def tearDown(self):
         reset()
         self.state.close()
+        os.environ.pop("GAWE_DATA_DIR", None)
+        os.environ.pop("GAWE_DOCS_DIR", None)
         self.tmp.cleanup()
-        from gawesorang.config import gallery_dir
-        import shutil
-        g = os.path.join(gallery_dir(), "dummy")
-        if os.path.isdir(g):
-            shutil.rmtree(g, ignore_errors=True)
-        m = os.path.join(gallery_dir(), os.pardir, "manifest.json")
-        mf = os.path.join(os.path.dirname(gallery_dir()), "manifest.json")
-        if os.path.exists(mf) and os.path.basename(mf) == "manifest.json":
-            try:
-                os.remove(mf)
-            except OSError:
-                pass
 
 
 class TestAIClientOffline(WorkerCase):

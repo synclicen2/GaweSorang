@@ -1,0 +1,72 @@
+{
+  "admin": "synclicen2",
+  "orchestrator": {
+    "mode": "autopilot",
+    "batch_size": 2,
+    "evaluation_horizon_h": 12,
+    "min_publish_interval_min": 0,
+    "approval_gate": null
+  },
+  "workers": {
+    "preproduction": {
+      "enabled": true,
+      "provider": "github-models"
+    },
+    "production": {
+      "enabled": true,
+      "provider": "cairosvg"
+    },
+    "publication": {
+      "enabled": true,
+      "provider": "pages"
+    },
+    "evaluation": {
+      "enabled": true,
+      "provider": "traffic+ai"
+    }
+  },
+  "ai": {
+    "primary_model": "openai/gpt-4.1",
+    "fallback_models": [
+      "deepseek/DeepSeek-V3-0324",
+      "meta/Llama-4-Scout-17B-16E-Instruct",
+      "microsoft/Phi-4"
+    ],
+    "temperature": 0.7,
+    "max_tokens": 700,
+    "request_timeout_s": 60,
+    "max_retries": 3,
+    "offline_fallback": true,
+    "token_env": "GITHUB_TOKEN",
+    "base_url": "https://models.github.ai/inference"
+  },
+  "publication": {
+    "channels": [
+      "gallery"
+    ],
+    "site_url": "https://synclicen2.github.io/GaweSorang/"
+  },
+  "lines": [
+    "kartu_kutipan",
+    "template_desain"
+  ],
+  "roles": {
+    "admin": [
+      "*"
+    ],
+    "orchestrator": [
+      "ticket.create",
+      "ticket.update",
+      "worker.dispatch",
+      "policy.read",
+      "recap.read",
+      "line.enable",
+      "line.disable"
+    ],
+    "worker": [
+      "ticket.read",
+      "ticket.update",
+      "recap.read"
+    ]
+  }
+}

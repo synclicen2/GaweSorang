@@ -46,3 +46,12 @@
 {"at": "2026-12-13T09:30:09Z", "actor": "worker.evaluasi", "action": "evaluate", "subject": "R-12130930", "result": "ok", "detail": {"published_24h": 2, "usulan": ["Pertahankan ritme publikasi berkala."]}}
 {"at": "2026-12-13T09:30:09Z", "actor": "orchestrator", "action": "recap", "subject": "R-12130930", "result": "ok", "detail": {"usulan": ["Pertahankan ritme publikasi berkala."]}}
 {"at": "2026-12-13T09:30:09Z", "actor": "orchestrator", "action": "cycle.end", "subject": "", "result": "ok", "detail": {"terbit": 2, "menunggu": 0, "gagal": 0, "tiket": 2}}
+{"at": "2026-12-13T09:31:22Z", "actor": "orchestrator", "action": "cycle.start", "subject": "", "result": "mulai", "detail": {}}
+{"at": "2026-12-13T09:31:24Z", "actor": "worker.preproduksi", "action": "brief", "subject": "kartu_kutipan-12130931108", "result": "ok", "detail": {"tema": "kemajuan"}}
+{"at": "2026-12-13T09:31:25Z", "actor": "orchestrator", "action": "initiate", "subject": "", "result": "ok", "detail": {"tiket": ["kartu_kutipan-12130931108"]}}
+{"at": "2026-12-13T09:31:25Z", "actor": "worker.produksi", "action": "produce", "subject": "kartu_kutipan-12130931108", "result": "ok", "detail": {"berkas": ["docs/gallery/kartu_kutipan/kartu_kutipan-12130931108.png", "docs/gallery/kartu_kutipan/kartu_kutipan-12130931108.svg"]}}
+{"at": "2026-12-13T09:31:25Z", "actor": "worker.publikasi", "action": "publish", "subject": "kartu_kutipan-12130931108", "result": "ok", "detail": {"kanal": ["gallery", "manifest"], "berkas": ["gallery/kartu_kutipan/kartu_kutipan-12130931108.png", "gallery/kartu_kutipan/kartu_kutipan-12130931108.svg"]}}
+{"at": "2026-12-13T09:31:25Z", "actor": "orchestrator", "action": "dispatch", "subject": "", "result": "ok", "detail": {"terbit": 1, "tunda": 0, "gagal": 0}}
+{"at": "2026-12-13T09:31:27Z", "actor": "worker.evaluasi", "action": "evaluate", "subject": "R-12130931", "result": "ok", "detail": {"published_24h": 1, "usulan": ["Pertahankan ritme publikasi berkala."]}}
+{"at": "2026-12-13T09:31:27Z", "actor": "orchestrator", "action": "recap", "subject": "R-12130931", "result": "ok", "detail": {"usulan": ["Pertahankan ritme publikasi berkala."]}}
+{"at": "2026-12-13T09:31:27Z", "actor": "orchestrator", "action": "cycle.end", "subject": "", "result": "ok", "detail": {"terbit": 1, "menunggu": 0, "gagal": 0, "tiket": 1}}

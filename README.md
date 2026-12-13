@@ -23,6 +23,14 @@ Ketika API AI tidak terjangkau, pabrik **tetap berjalan** lewat generator heuris
 
 Menambah lini baru = menulis satu kelas `LineRecipe` (plug-in), tanpa mengubah orkestrator.
 
+## Panel Admin (Cloudflare Worker)
+
+`https://gawesorang-admin.palm-price.workers.dev` — login admin + konsol kendali:
+status pabrik, tombol "Jalankan Siklus" (dispatch GitHub Actions), pantau run,
+rekap evaluasi. Sesi cookie HMAC-SHA256 (8 jam), rate-limit login, CSP ketat.
+Sumber: `cloudflare/worker.js`; konfigurasi: `wrangler.toml` (root);
+panduan deploy: `cloudflare/README-deploy.md`; uji: `cloudflare/test_worker.py` (12/12).
+
 ## Dashboard
 
 `docs/index.html` — skema **purple haze + gold + biru malam**, responsif penuh (375px → desktop), membaca `snapshot.json`, `manifest.json`, dan galeri. Aktif otomatis begitu GitHub Pages dinyalakan.

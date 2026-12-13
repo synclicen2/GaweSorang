@@ -231,6 +231,38 @@
         "gallery/kartu_kutipan/kartu_kutipan-12131105927.png",
         "gallery/kartu_kutipan/kartu_kutipan-12131105927.svg"
       ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Fokus",
+      "theme": "fokus",
+      "quote": "Tongkat kayu dan tongkat besi keduanya jadi besar kalau diarahkan",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12131115803.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12131115803",
+      "published_at": "2026-12-13T11:15:16Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12131115803.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12131115803.svg"
+      ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Belajar",
+      "theme": "belajar",
+      "quote": "Tidak ada yang menghambat belajar selain berhenti mencoba",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12131115960.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12131115960",
+      "published_at": "2026-12-13T11:15:16Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12131115960.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12131115960.svg"
+      ]
     }
   ]
 }

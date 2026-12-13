@@ -247,6 +247,22 @@
         "gallery/kartu_kutipan/kartu_kutipan-12131120347.png",
         "gallery/kartu_kutipan/kartu_kutipan-12131120347.svg"
       ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Kerja Keras",
+      "theme": "kerja keras",
+      "quote": "Keringat hari ini adalah penghematan penyesalan esok",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12131130916.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12131130916",
+      "published_at": "2026-12-13T11:30:22Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12131130916.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12131130916.svg"
+      ]
     }
   ]
 }

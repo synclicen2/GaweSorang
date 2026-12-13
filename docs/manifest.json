@@ -199,6 +199,22 @@
         "gallery/kartu_kutipan/kartu_kutipan-12130930927.png",
         "gallery/kartu_kutipan/kartu_kutipan-12130930927.svg"
       ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Kemajuan",
+      "theme": "kemajuan",
+      "quote": "Jangan bandingkan dirimu dengan orang lain, bandingkan dengan dirimu kemarin",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12130931108.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12130931108",
+      "published_at": "2026-12-13T09:31:25Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12130931108.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12130931108.svg"
+      ]
     }
   ]
 }

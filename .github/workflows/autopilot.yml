@@ -58,7 +58,8 @@ jobs:
 
       - name: Catat catatan manajer (jika ada)
         if: ${{ github.event.inputs.note != '' }}
-        run: echo "Catatan manajer: ${{ github.event.inputs.note }}" >> $GITHUB_STEP_SUMMARY
+        run: |
+          echo "Catatan manajer: ${{ github.event.inputs.note }}" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Commit & push hasil siklus
         run: |

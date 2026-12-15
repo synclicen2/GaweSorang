@@ -499,6 +499,90 @@
         "gallery/template_desain/template_desain-12150254121-story1.png",
         "gallery/template_desain/template_desain-12150254121-story1.svg"
       ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Disiplin",
+      "theme": "disiplin",
+      "quote": "Rajin pangkal pandai",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12151458424.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12151458424",
+      "published_at": "2026-12-15T14:58:58Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12151458424.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12151458424.svg"
+      ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Kemajuan",
+      "theme": "kemajuan",
+      "quote": "Jangan bandingkan dirimu dengan orang lain, bandingkan dengan dirimu kemarin",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12151458778.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12151458778",
+      "published_at": "2026-12-15T14:58:58Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12151458778.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12151458778.svg"
+      ]
+    },
+    {
+      "line": "template_desain",
+      "label": "Template Desain",
+      "title": "Template Pengumuman #1",
+      "theme": "pengumuman",
+      "purpose": "pengumuman",
+      "headline": "SABTU · 19.00 WIB",
+      "sub": "Sesi belajar bersama terbuka untuk umum",
+      "variants": 5,
+      "image": "gallery/template_desain/template_desain-12151458638-feed0.png",
+      "url": "",
+      "ticket": "template_desain-12151458638",
+      "published_at": "2026-12-15T14:58:58Z",
+      "files": [
+        "gallery/template_desain/template_desain-12151458638-feed0.png",
+        "gallery/template_desain/template_desain-12151458638-feed0.svg",
+        "gallery/template_desain/template_desain-12151458638-feed1.png",
+        "gallery/template_desain/template_desain-12151458638-feed1.svg",
+        "gallery/template_desain/template_desain-12151458638-feed2.png",
+        "gallery/template_desain/template_desain-12151458638-feed2.svg",
+        "gallery/template_desain/template_desain-12151458638-story0.png",
+        "gallery/template_desain/template_desain-12151458638-story0.svg",
+        "gallery/template_desain/template_desain-12151458638-story1.png",
+        "gallery/template_desain/template_desain-12151458638-story1.svg"
+      ]
+    },
+    {
+      "line": "template_desain",
+      "label": "Template Desain",
+      "title": "Template Tips #2",
+      "theme": "tips",
+      "purpose": "tips",
+      "headline": "3 LANGKAH CEPAT",
+      "sub": "Cara memulai tanpa berpikir rumit",
+      "variants": 5,
+      "image": "gallery/template_desain/template_desain-12151458228-feed0.png",
+      "url": "",
+      "ticket": "template_desain-12151458228",
+      "published_at": "2026-12-15T14:58:58Z",
+      "files": [
+        "gallery/template_desain/template_desain-12151458228-feed0.png",
+        "gallery/template_desain/template_desain-12151458228-feed0.svg",
+        "gallery/template_desain/template_desain-12151458228-feed1.png",
+        "gallery/template_desain/template_desain-12151458228-feed1.svg",
+        "gallery/template_desain/template_desain-12151458228-feed2.png",
+        "gallery/template_desain/template_desain-12151458228-feed2.svg",
+        "gallery/template_desain/template_desain-12151458228-story0.png",
+        "gallery/template_desain/template_desain-12151458228-story0.svg",
+        "gallery/template_desain/template_desain-12151458228-story1.png",
+        "gallery/template_desain/template_desain-12151458228-story1.svg"
+      ]
     }
   ]
 }

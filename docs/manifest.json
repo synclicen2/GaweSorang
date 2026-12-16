@@ -583,6 +583,22 @@
         "gallery/template_desain/template_desain-12151458228-story1.png",
         "gallery/template_desain/template_desain-12151458228-story1.svg"
       ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Kesabaran",
+      "theme": "kesabaran",
+      "quote": "Pohon besar tumbuh dari biji yang tidak terburu-buru",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12160205378.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12160205378",
+      "published_at": "2026-12-16T02:05:36Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12160205378.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12160205378.svg"
+      ]
     }
   ]
 }

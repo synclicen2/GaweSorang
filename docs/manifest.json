@@ -683,6 +683,48 @@
         "gallery/template_desain/template_desain-12161404865-story1.png",
         "gallery/template_desain/template_desain-12161404865-story1.svg"
       ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Konsistensi",
+      "theme": "konsistensi",
+      "quote": "Sedikit tapi rutin mengalahkan banyak tapi sesekali",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12170158248.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12170158248",
+      "published_at": "2026-12-17T01:58:48Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12170158248.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12170158248.svg"
+      ]
+    },
+    {
+      "line": "template_desain",
+      "label": "Template Desain",
+      "title": "Template Pengumuman #2",
+      "theme": "pengumuman",
+      "purpose": "pengumuman",
+      "headline": "SABTU · 19.00 WIB",
+      "sub": "Sesi belajar bersama terbuka untuk umum",
+      "variants": 5,
+      "image": "gallery/template_desain/template_desain-12170158384-feed0.png",
+      "url": "",
+      "ticket": "template_desain-12170158384",
+      "published_at": "2026-12-17T01:58:48Z",
+      "files": [
+        "gallery/template_desain/template_desain-12170158384-feed0.png",
+        "gallery/template_desain/template_desain-12170158384-feed0.svg",
+        "gallery/template_desain/template_desain-12170158384-feed1.png",
+        "gallery/template_desain/template_desain-12170158384-feed1.svg",
+        "gallery/template_desain/template_desain-12170158384-feed2.png",
+        "gallery/template_desain/template_desain-12170158384-feed2.svg",
+        "gallery/template_desain/template_desain-12170158384-story0.png",
+        "gallery/template_desain/template_desain-12170158384-story0.svg",
+        "gallery/template_desain/template_desain-12170158384-story1.png",
+        "gallery/template_desain/template_desain-12170158384-story1.svg"
+      ]
     }
   ]
 }

@@ -809,6 +809,74 @@
         "gallery/template_desain/template_desain-12171405138-story1.png",
         "gallery/template_desain/template_desain-12171405138-story1.svg"
       ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Disiplin",
+      "theme": "disiplin",
+      "quote": "Rajin pangkal pandai",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12180159849.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12180159849",
+      "published_at": "2026-12-18T01:59:09Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12180159849.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12180159849.svg"
+      ]
+    },
+    {
+      "line": "template_desain",
+      "label": "Template Desain",
+      "title": "Template Tips #1",
+      "theme": "tips",
+      "purpose": "tips",
+      "headline": "3 LANGKAH CEPAT",
+      "sub": "Cara memulai tanpa berpikir rumit",
+      "variants": 5,
+      "image": "gallery/template_desain/template_desain-12180159862-feed0.png",
+      "url": "",
+      "ticket": "template_desain-12180159862",
+      "published_at": "2026-12-18T01:59:09Z",
+      "files": [
+        "gallery/template_desain/template_desain-12180159862-feed0.png",
+        "gallery/template_desain/template_desain-12180159862-feed0.svg",
+        "gallery/template_desain/template_desain-12180159862-feed1.png",
+        "gallery/template_desain/template_desain-12180159862-feed1.svg",
+        "gallery/template_desain/template_desain-12180159862-feed2.png",
+        "gallery/template_desain/template_desain-12180159862-feed2.svg",
+        "gallery/template_desain/template_desain-12180159862-story0.png",
+        "gallery/template_desain/template_desain-12180159862-story0.svg",
+        "gallery/template_desain/template_desain-12180159862-story1.png",
+        "gallery/template_desain/template_desain-12180159862-story1.svg"
+      ]
+    },
+    {
+      "line": "template_desain",
+      "label": "Template Desain",
+      "title": "Template Tips #2",
+      "theme": "tips",
+      "purpose": "tips",
+      "headline": "3 LANGKAH CEPAT",
+      "sub": "Cara memulai tanpa berpikir rumit",
+      "variants": 5,
+      "image": "gallery/template_desain/template_desain-12180159516-feed0.png",
+      "url": "",
+      "ticket": "template_desain-12180159516",
+      "published_at": "2026-12-18T01:59:10Z",
+      "files": [
+        "gallery/template_desain/template_desain-12180159516-feed0.png",
+        "gallery/template_desain/template_desain-12180159516-feed0.svg",
+        "gallery/template_desain/template_desain-12180159516-feed1.png",
+        "gallery/template_desain/template_desain-12180159516-feed1.svg",
+        "gallery/template_desain/template_desain-12180159516-feed2.png",
+        "gallery/template_desain/template_desain-12180159516-feed2.svg",
+        "gallery/template_desain/template_desain-12180159516-story0.png",
+        "gallery/template_desain/template_desain-12180159516-story0.svg",
+        "gallery/template_desain/template_desain-12180159516-story1.png",
+        "gallery/template_desain/template_desain-12180159516-story1.svg"
+      ]
     }
   ]
 }

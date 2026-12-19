@@ -1003,6 +1003,38 @@
         "gallery/template_desain/template_desain-12190158836-story1.png",
         "gallery/template_desain/template_desain-12190158836-story1.svg"
       ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Kesabaran",
+      "theme": "kesabaran",
+      "quote": "Pohon besar tumbuh dari biji yang tidak terburu-buru",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12191347479.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12191347479",
+      "published_at": "2026-12-19T13:47:04Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12191347479.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12191347479.svg"
+      ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Kemajuan",
+      "theme": "kemajuan",
+      "quote": "Jangan bandingkan dirimu dengan orang lain, bandingkan dengan dirimu kemarin",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12191347847.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12191347847",
+      "published_at": "2026-12-19T13:47:05Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12191347847.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12191347847.svg"
+      ]
     }
   ]
 }

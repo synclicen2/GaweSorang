@@ -1287,6 +1287,90 @@
         "gallery/template_desain/template_desain-12210217525-story1.png",
         "gallery/template_desain/template_desain-12210217525-story1.svg"
       ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Fokus",
+      "theme": "fokus",
+      "quote": "Tongkat kayu dan tongkat besi keduanya jadi besar kalau diarahkan",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12211412334.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12211412334",
+      "published_at": "2026-12-21T14:12:41Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12211412334.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12211412334.svg"
+      ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Konsistensi",
+      "theme": "konsistensi",
+      "quote": "Sedikit tapi rutin mengalahkan banyak tapi sesekali",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12211412815.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12211412815",
+      "published_at": "2026-12-21T14:12:41Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12211412815.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12211412815.svg"
+      ]
+    },
+    {
+      "line": "template_desain",
+      "label": "Template Desain",
+      "title": "Template Promo #1",
+      "theme": "promo",
+      "purpose": "promo",
+      "headline": "POTONGAN 40%",
+      "sub": "Berlaku akhir pekan ini saja",
+      "variants": 5,
+      "image": "gallery/template_desain/template_desain-12211412299-feed0.png",
+      "url": "",
+      "ticket": "template_desain-12211412299",
+      "published_at": "2026-12-21T14:12:41Z",
+      "files": [
+        "gallery/template_desain/template_desain-12211412299-feed0.png",
+        "gallery/template_desain/template_desain-12211412299-feed0.svg",
+        "gallery/template_desain/template_desain-12211412299-feed1.png",
+        "gallery/template_desain/template_desain-12211412299-feed1.svg",
+        "gallery/template_desain/template_desain-12211412299-feed2.png",
+        "gallery/template_desain/template_desain-12211412299-feed2.svg",
+        "gallery/template_desain/template_desain-12211412299-story0.png",
+        "gallery/template_desain/template_desain-12211412299-story0.svg",
+        "gallery/template_desain/template_desain-12211412299-story1.png",
+        "gallery/template_desain/template_desain-12211412299-story1.svg"
+      ]
+    },
+    {
+      "line": "template_desain",
+      "label": "Template Desain",
+      "title": "Template Pengumuman #2",
+      "theme": "pengumuman",
+      "purpose": "pengumuman",
+      "headline": "SABTU · 19.00 WIB",
+      "sub": "Sesi belajar bersama terbuka untuk umum",
+      "variants": 5,
+      "image": "gallery/template_desain/template_desain-12211412551-feed0.png",
+      "url": "",
+      "ticket": "template_desain-12211412551",
+      "published_at": "2026-12-21T14:12:41Z",
+      "files": [
+        "gallery/template_desain/template_desain-12211412551-feed0.png",
+        "gallery/template_desain/template_desain-12211412551-feed0.svg",
+        "gallery/template_desain/template_desain-12211412551-feed1.png",
+        "gallery/template_desain/template_desain-12211412551-feed1.svg",
+        "gallery/template_desain/template_desain-12211412551-feed2.png",
+        "gallery/template_desain/template_desain-12211412551-feed2.svg",
+        "gallery/template_desain/template_desain-12211412551-story0.png",
+        "gallery/template_desain/template_desain-12211412551-story0.svg",
+        "gallery/template_desain/template_desain-12211412551-story1.png",
+        "gallery/template_desain/template_desain-12211412551-story1.svg"
+      ]
     }
   ]
 }

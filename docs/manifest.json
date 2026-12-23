@@ -1487,6 +1487,38 @@
         "gallery/template_desain/template_desain-12221411126-story1.png",
         "gallery/template_desain/template_desain-12221411126-story1.svg"
       ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Kerja Keras",
+      "theme": "kerja keras",
+      "quote": "Keringat hari ini adalah penghematan penyesalan esok",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12230209774.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12230209774",
+      "published_at": "2026-12-23T02:09:57Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12230209774.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12230209774.svg"
+      ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Kesabaran",
+      "theme": "kesabaran",
+      "quote": "Pohon besar tumbuh dari biji yang tidak terburu-buru",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12230209202.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12230209202",
+      "published_at": "2026-12-23T02:09:57Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12230209202.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12230209202.svg"
+      ]
     }
   ]
 }

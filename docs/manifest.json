@@ -1587,6 +1587,90 @@
         "gallery/template_desain/template_desain-12231408525-story1.png",
         "gallery/template_desain/template_desain-12231408525-story1.svg"
       ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Kesabaran",
+      "theme": "kesabaran",
+      "quote": "Pohon besar tumbuh dari biji yang tidak terburu-buru",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12240211596.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12240211596",
+      "published_at": "2026-12-24T02:11:35Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12240211596.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12240211596.svg"
+      ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Keberanian",
+      "theme": "keberanian",
+      "quote": "Takut boleh, mundur jangan",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12240211329.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12240211329",
+      "published_at": "2026-12-24T02:11:35Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12240211329.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12240211329.svg"
+      ]
+    },
+    {
+      "line": "template_desain",
+      "label": "Template Desain",
+      "title": "Template Promo #1",
+      "theme": "promo",
+      "purpose": "promo",
+      "headline": "POTONGAN 40%",
+      "sub": "Berlaku akhir pekan ini saja",
+      "variants": 5,
+      "image": "gallery/template_desain/template_desain-12240211632-feed0.png",
+      "url": "",
+      "ticket": "template_desain-12240211632",
+      "published_at": "2026-12-24T02:11:35Z",
+      "files": [
+        "gallery/template_desain/template_desain-12240211632-feed0.png",
+        "gallery/template_desain/template_desain-12240211632-feed0.svg",
+        "gallery/template_desain/template_desain-12240211632-feed1.png",
+        "gallery/template_desain/template_desain-12240211632-feed1.svg",
+        "gallery/template_desain/template_desain-12240211632-feed2.png",
+        "gallery/template_desain/template_desain-12240211632-feed2.svg",
+        "gallery/template_desain/template_desain-12240211632-story0.png",
+        "gallery/template_desain/template_desain-12240211632-story0.svg",
+        "gallery/template_desain/template_desain-12240211632-story1.png",
+        "gallery/template_desain/template_desain-12240211632-story1.svg"
+      ]
+    },
+    {
+      "line": "template_desain",
+      "label": "Template Desain",
+      "title": "Template Promo #2",
+      "theme": "promo",
+      "purpose": "promo",
+      "headline": "POTONGAN 40%",
+      "sub": "Berlaku akhir pekan ini saja",
+      "variants": 5,
+      "image": "gallery/template_desain/template_desain-12240211308-feed0.png",
+      "url": "",
+      "ticket": "template_desain-12240211308",
+      "published_at": "2026-12-24T02:11:35Z",
+      "files": [
+        "gallery/template_desain/template_desain-12240211308-feed0.png",
+        "gallery/template_desain/template_desain-12240211308-feed0.svg",
+        "gallery/template_desain/template_desain-12240211308-feed1.png",
+        "gallery/template_desain/template_desain-12240211308-feed1.svg",
+        "gallery/template_desain/template_desain-12240211308-feed2.png",
+        "gallery/template_desain/template_desain-12240211308-feed2.svg",
+        "gallery/template_desain/template_desain-12240211308-story0.png",
+        "gallery/template_desain/template_desain-12240211308-story0.svg",
+        "gallery/template_desain/template_desain-12240211308-story1.png",
+        "gallery/template_desain/template_desain-12240211308-story1.svg"
+      ]
     }
   ]
 }

@@ -1671,6 +1671,38 @@
         "gallery/template_desain/template_desain-12240211308-story1.png",
         "gallery/template_desain/template_desain-12240211308-story1.svg"
       ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Kemajuan",
+      "theme": "kemajuan",
+      "quote": "Jangan bandingkan dirimu dengan orang lain, bandingkan dengan dirimu kemarin",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12241408450.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12241408450",
+      "published_at": "2026-12-24T14:08:26Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12241408450.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12241408450.svg"
+      ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Konsistensi",
+      "theme": "konsistensi",
+      "quote": "Sedikit tapi rutin mengalahkan banyak tapi sesekali",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12241408442.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12241408442",
+      "published_at": "2026-12-24T14:08:26Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12241408442.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12241408442.svg"
+      ]
     }
   ]
 }

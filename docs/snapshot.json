@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-24T14:08:28Z",
+  "generated_at": "2026-12-25T02:11:25Z",
   "policy_mode": "autopilot",
   "totals": {
-    "tickets": 84,
-    "published": 84,
+    "tickets": 88,
+    "published": 88,
     "failed": 0
   },
   "by_line": {
     "kartu_kutipan": {
-      "total": 48,
+      "total": 50,
       "published": 0,
       "failed": 0,
-      "evaluated": 48,
+      "evaluated": 50,
       "avg_score": 80.0
     },
     "template_desain": {
-      "total": 36,
+      "total": 38,
       "published": 0,
       "failed": 0,
-      "evaluated": 36,
+      "evaluated": 38,
       "avg_score": 80.0
     }
   },
@@ -2158,6 +2158,110 @@
       "url": "https://synclicen2.github.io/GaweSorang/",
       "score": 80.0,
       "note": ""
+    },
+    {
+      "id": "kartu_kutipan-12250211959",
+      "line": "kartu_kutipan",
+      "status": "evaluated",
+      "created_at": "2026-12-25T02:11:20Z",
+      "updated_at": "2026-12-25T02:11:25Z",
+      "title": "Kartu Kutipan: Fokus",
+      "theme": "fokus",
+      "recipe": "quote_card_v1",
+      "keywords": [
+        "fokus",
+        "kutipan",
+        "motivasi"
+      ],
+      "files": [
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12250211959.png",
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12250211959.svg"
+      ],
+      "url": "https://synclicen2.github.io/GaweSorang/",
+      "score": 80.0,
+      "note": ""
+    },
+    {
+      "id": "kartu_kutipan-12250211746",
+      "line": "kartu_kutipan",
+      "status": "evaluated",
+      "created_at": "2026-12-25T02:11:20Z",
+      "updated_at": "2026-12-25T02:11:25Z",
+      "title": "Kartu Kutipan: Konsistensi",
+      "theme": "konsistensi",
+      "recipe": "quote_card_v1",
+      "keywords": [
+        "konsistensi",
+        "kutipan",
+        "motivasi"
+      ],
+      "files": [
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12250211746.png",
+        "docs/gallery/kartu_kutipan/kartu_kutipan-12250211746.svg"
+      ],
+      "url": "https://synclicen2.github.io/GaweSorang/",
+      "score": 80.0,
+      "note": ""
+    },
+    {
+      "id": "template_desain-12250211804",
+      "line": "template_desain",
+      "status": "evaluated",
+      "created_at": "2026-12-25T02:11:22Z",
+      "updated_at": "2026-12-25T02:11:25Z",
+      "title": "Template Promo #1",
+      "theme": "promo",
+      "recipe": "design_template_v1",
+      "keywords": [
+        "promo",
+        "template",
+        "desain"
+      ],
+      "files": [
+        "docs/gallery/template_desain/template_desain-12250211804-feed0.png",
+        "docs/gallery/template_desain/template_desain-12250211804-feed0.svg",
+        "docs/gallery/template_desain/template_desain-12250211804-feed1.png",
+        "docs/gallery/template_desain/template_desain-12250211804-feed1.svg",
+        "docs/gallery/template_desain/template_desain-12250211804-feed2.png",
+        "docs/gallery/template_desain/template_desain-12250211804-feed2.svg",
+        "docs/gallery/template_desain/template_desain-12250211804-story0.png",
+        "docs/gallery/template_desain/template_desain-12250211804-story0.svg",
+        "docs/gallery/template_desain/template_desain-12250211804-story1.png",
+        "docs/gallery/template_desain/template_desain-12250211804-story1.svg"
+      ],
+      "url": "https://synclicen2.github.io/GaweSorang/",
+      "score": 80.0,
+      "note": ""
+    },
+    {
+      "id": "template_desain-12250211497",
+      "line": "template_desain",
+      "status": "evaluated",
+      "created_at": "2026-12-25T02:11:22Z",
+      "updated_at": "2026-12-25T02:11:25Z",
+      "title": "Template Promo #2",
+      "theme": "promo",
+      "recipe": "design_template_v1",
+      "keywords": [
+        "promo",
+        "template",
+        "desain"
+      ],
+      "files": [
+        "docs/gallery/template_desain/template_desain-12250211497-feed0.png",
+        "docs/gallery/template_desain/template_desain-12250211497-feed0.svg",
+        "docs/gallery/template_desain/template_desain-12250211497-feed1.png",
+        "docs/gallery/template_desain/template_desain-12250211497-feed1.svg",
+        "docs/gallery/template_desain/template_desain-12250211497-feed2.png",
+        "docs/gallery/template_desain/template_desain-12250211497-feed2.svg",
+        "docs/gallery/template_desain/template_desain-12250211497-story0.png",
+        "docs/gallery/template_desain/template_desain-12250211497-story0.svg",
+        "docs/gallery/template_desain/template_desain-12250211497-story1.png",
+        "docs/gallery/template_desain/template_desain-12250211497-story1.svg"
+      ],
+      "url": "https://synclicen2.github.io/GaweSorang/",
+      "score": 80.0,
+      "note": ""
     }
   ],
   "policy": {
@@ -2215,23 +2319,21 @@
     }
   },
   "latest_recap": {
-    "id": "R-12241408",
-    "at": "2026-12-24T14:08:28Z",
+    "id": "R-12250211",
+    "at": "2026-12-25T02:11:25Z",
     "horizon_h": 12,
     "totals": {
-      "tickets_total": 84,
-      "published_24h": 2,
+      "tickets_total": 88,
+      "published_24h": 4,
       "failed_24h": 0,
       "avg_score": 80.0
     },
     "per_line": {
       "kartu_kutipan": {
-        "total": 48,
+        "total": 50,
         "published": 2,
         "failed": 0,
         "themes": [
-          "kemajuan",
-          "disiplin",
           "kemajuan",
           "kerja keras",
           "kesabaran",
@@ -2239,22 +2341,24 @@
           "kesabaran",
           "keberanian",
           "kemajuan",
+          "konsistensi",
+          "fokus",
           "konsistensi"
         ]
       },
       "template_desain": {
-        "total": 36,
-        "published": 0,
+        "total": 38,
+        "published": 2,
         "failed": 0,
         "themes": [
-          "tips",
-          "tips",
           "promo",
           "pengumuman",
           "promo",
           "pengumuman",
           "promo",
           "pengumuman",
+          "promo",
+          "promo",
           "promo",
           "promo"
         ]
@@ -2269,77 +2373,38 @@
   },
   "recent_ledger": [
     {
-      "at": "2026-12-24T02:11:37Z",
-      "actor": "orchestrator",
-      "action": "cycle.end",
-      "subject": "",
-      "result": "ok",
-      "detail": {
-        "terbit": 4,
-        "menunggu": 0,
-        "gagal": 0,
-        "tiket": 4
-      }
-    },
-    {
-      "at": "2026-12-24T14:08:21Z",
-      "actor": "orchestrator",
-      "action": "cycle.start",
-      "subject": "",
-      "result": "mulai",
-      "detail": {}
-    },
-    {
-      "at": "2026-12-24T14:08:23Z",
-      "actor": "worker.preproduksi",
-      "action": "brief",
-      "subject": "kartu_kutipan-12241408450",
-      "result": "ok",
-      "detail": {
-        "tema": "kemajuan"
-      }
-    },
-    {
-      "at": "2026-12-24T14:08:23Z",
-      "actor": "worker.preproduksi",
-      "action": "brief",
-      "subject": "kartu_kutipan-12241408442",
-      "result": "ok",
-      "detail": {
-        "tema": "konsistensi"
-      }
-    },
-    {
-      "at": "2026-12-24T14:08:25Z",
+      "at": "2026-12-25T02:11:23Z",
       "actor": "orchestrator",
       "action": "initiate",
       "subject": "",
       "result": "ok",
       "detail": {
         "tiket": [
-          "kartu_kutipan-12241408450",
-          "kartu_kutipan-12241408442"
+          "kartu_kutipan-12250211959",
+          "kartu_kutipan-12250211746",
+          "template_desain-12250211804",
+          "template_desain-12250211497"
         ]
       }
     },
     {
-      "at": "2026-12-24T14:08:26Z",
+      "at": "2026-12-25T02:11:23Z",
       "actor": "worker.produksi",
       "action": "produce",
-      "subject": "kartu_kutipan-12241408450",
+      "subject": "kartu_kutipan-12250211959",
       "result": "ok",
       "detail": {
         "berkas": [
-          "docs/gallery/kartu_kutipan/kartu_kutipan-12241408450.png",
-          "docs/gallery/kartu_kutipan/kartu_kutipan-12241408450.svg"
+          "docs/gallery/kartu_kutipan/kartu_kutipan-12250211959.png",
+          "docs/gallery/kartu_kutipan/kartu_kutipan-12250211959.svg"
         ]
       }
     },
     {
-      "at": "2026-12-24T14:08:26Z",
+      "at": "2026-12-25T02:11:23Z",
       "actor": "worker.publikasi",
       "action": "publish",
-      "subject": "kartu_kutipan-12241408450",
+      "subject": "kartu_kutipan-12250211959",
       "result": "ok",
       "detail": {
         "kanal": [
@@ -2347,29 +2412,29 @@
           "manifest"
         ],
         "berkas": [
-          "gallery/kartu_kutipan/kartu_kutipan-12241408450.png",
-          "gallery/kartu_kutipan/kartu_kutipan-12241408450.svg"
+          "gallery/kartu_kutipan/kartu_kutipan-12250211959.png",
+          "gallery/kartu_kutipan/kartu_kutipan-12250211959.svg"
         ]
       }
     },
     {
-      "at": "2026-12-24T14:08:26Z",
+      "at": "2026-12-25T02:11:23Z",
       "actor": "worker.produksi",
       "action": "produce",
-      "subject": "kartu_kutipan-12241408442",
+      "subject": "kartu_kutipan-12250211746",
       "result": "ok",
       "detail": {
         "berkas": [
-          "docs/gallery/kartu_kutipan/kartu_kutipan-12241408442.png",
-          "docs/gallery/kartu_kutipan/kartu_kutipan-12241408442.svg"
+          "docs/gallery/kartu_kutipan/kartu_kutipan-12250211746.png",
+          "docs/gallery/kartu_kutipan/kartu_kutipan-12250211746.svg"
         ]
       }
     },
     {
-      "at": "2026-12-24T14:08:26Z",
+      "at": "2026-12-25T02:11:23Z",
       "actor": "worker.publikasi",
       "action": "publish",
-      "subject": "kartu_kutipan-12241408442",
+      "subject": "kartu_kutipan-12250211746",
       "result": "ok",
       "detail": {
         "kanal": [
@@ -2377,41 +2442,133 @@
           "manifest"
         ],
         "berkas": [
-          "gallery/kartu_kutipan/kartu_kutipan-12241408442.png",
-          "gallery/kartu_kutipan/kartu_kutipan-12241408442.svg"
+          "gallery/kartu_kutipan/kartu_kutipan-12250211746.png",
+          "gallery/kartu_kutipan/kartu_kutipan-12250211746.svg"
         ]
       }
     },
     {
-      "at": "2026-12-24T14:08:26Z",
+      "at": "2026-12-25T02:11:23Z",
+      "actor": "worker.produksi",
+      "action": "produce",
+      "subject": "template_desain-12250211804",
+      "result": "ok",
+      "detail": {
+        "berkas": [
+          "docs/gallery/template_desain/template_desain-12250211804-feed0.png",
+          "docs/gallery/template_desain/template_desain-12250211804-feed0.svg",
+          "docs/gallery/template_desain/template_desain-12250211804-feed1.png",
+          "docs/gallery/template_desain/template_desain-12250211804-feed1.svg",
+          "docs/gallery/template_desain/template_desain-12250211804-feed2.png",
+          "docs/gallery/template_desain/template_desain-12250211804-feed2.svg",
+          "docs/gallery/template_desain/template_desain-12250211804-story0.png",
+          "docs/gallery/template_desain/template_desain-12250211804-story0.svg",
+          "docs/gallery/template_desain/template_desain-12250211804-story1.png",
+          "docs/gallery/template_desain/template_desain-12250211804-story1.svg"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-25T02:11:23Z",
+      "actor": "worker.publikasi",
+      "action": "publish",
+      "subject": "template_desain-12250211804",
+      "result": "ok",
+      "detail": {
+        "kanal": [
+          "gallery",
+          "manifest"
+        ],
+        "berkas": [
+          "gallery/template_desain/template_desain-12250211804-feed0.png",
+          "gallery/template_desain/template_desain-12250211804-feed0.svg",
+          "gallery/template_desain/template_desain-12250211804-feed1.png",
+          "gallery/template_desain/template_desain-12250211804-feed1.svg",
+          "gallery/template_desain/template_desain-12250211804-feed2.png",
+          "gallery/template_desain/template_desain-12250211804-feed2.svg",
+          "gallery/template_desain/template_desain-12250211804-story0.png",
+          "gallery/template_desain/template_desain-12250211804-story0.svg",
+          "gallery/template_desain/template_desain-12250211804-story1.png",
+          "gallery/template_desain/template_desain-12250211804-story1.svg"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-25T02:11:23Z",
+      "actor": "worker.produksi",
+      "action": "produce",
+      "subject": "template_desain-12250211497",
+      "result": "ok",
+      "detail": {
+        "berkas": [
+          "docs/gallery/template_desain/template_desain-12250211497-feed0.png",
+          "docs/gallery/template_desain/template_desain-12250211497-feed0.svg",
+          "docs/gallery/template_desain/template_desain-12250211497-feed1.png",
+          "docs/gallery/template_desain/template_desain-12250211497-feed1.svg",
+          "docs/gallery/template_desain/template_desain-12250211497-feed2.png",
+          "docs/gallery/template_desain/template_desain-12250211497-feed2.svg",
+          "docs/gallery/template_desain/template_desain-12250211497-story0.png",
+          "docs/gallery/template_desain/template_desain-12250211497-story0.svg",
+          "docs/gallery/template_desain/template_desain-12250211497-story1.png",
+          "docs/gallery/template_desain/template_desain-12250211497-story1.svg"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-25T02:11:23Z",
+      "actor": "worker.publikasi",
+      "action": "publish",
+      "subject": "template_desain-12250211497",
+      "result": "ok",
+      "detail": {
+        "kanal": [
+          "gallery",
+          "manifest"
+        ],
+        "berkas": [
+          "gallery/template_desain/template_desain-12250211497-feed0.png",
+          "gallery/template_desain/template_desain-12250211497-feed0.svg",
+          "gallery/template_desain/template_desain-12250211497-feed1.png",
+          "gallery/template_desain/template_desain-12250211497-feed1.svg",
+          "gallery/template_desain/template_desain-12250211497-feed2.png",
+          "gallery/template_desain/template_desain-12250211497-feed2.svg",
+          "gallery/template_desain/template_desain-12250211497-story0.png",
+          "gallery/template_desain/template_desain-12250211497-story0.svg",
+          "gallery/template_desain/template_desain-12250211497-story1.png",
+          "gallery/template_desain/template_desain-12250211497-story1.svg"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-25T02:11:23Z",
       "actor": "orchestrator",
       "action": "dispatch",
       "subject": "",
       "result": "ok",
       "detail": {
-        "terbit": 2,
+        "terbit": 4,
         "tunda": 0,
         "gagal": 0
       }
     },
     {
-      "at": "2026-12-24T14:08:28Z",
+      "at": "2026-12-25T02:11:25Z",
       "actor": "worker.evaluasi",
       "action": "evaluate",
-      "subject": "R-12241408",
+      "subject": "R-12250211",
       "result": "ok",
       "detail": {
-        "published_24h": 2,
+        "published_24h": 4,
         "usulan": [
           "Pertahankan ritme publikasi berkala."
         ]
       }
     },
     {
-      "at": "2026-12-24T14:08:28Z",
+      "at": "2026-12-25T02:11:25Z",
       "actor": "orchestrator",
       "action": "recap",
-      "subject": "R-12241408",
+      "subject": "R-12250211",
       "result": "ok",
       "detail": {
         "usulan": [
@@ -2421,6 +2578,22 @@
     }
   ],
   "recent_events": [
+    {
+      "at": "2026-12-25T02:11:18Z",
+      "kind": "cycle.start",
+      "ticket": null,
+      "worker": "orchestrator",
+      "detail": {}
+    },
+    {
+      "at": "2026-12-24T14:08:28Z",
+      "kind": "cycle.end",
+      "ticket": null,
+      "worker": "orchestrator",
+      "detail": {
+        "published": 2
+      }
+    },
     {
       "at": "2026-12-24T14:08:21Z",
       "kind": "cycle.start",
@@ -2499,22 +2672,6 @@
       "worker": "orchestrator",
       "detail": {
         "published": 2
-      }
-    },
-    {
-      "at": "2026-12-22T02:10:04Z",
-      "kind": "cycle.start",
-      "ticket": null,
-      "worker": "orchestrator",
-      "detail": {}
-    },
-    {
-      "at": "2026-12-21T14:12:43Z",
-      "kind": "cycle.end",
-      "ticket": null,
-      "worker": "orchestrator",
-      "detail": {
-        "published": 4
       }
     }
   ]

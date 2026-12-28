@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920">
+  <defs>
+    <linearGradient id="sbg0" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1033"/>
+      <stop offset="1" stop-color="#0d1b4c"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#sbg0)"/>
+  <rect x="60" y="620" width="960" height="10" fill="#d4af37"/><circle cx="540" cy="380" r="260" fill="#8a5cf6" opacity="0.28" filter="url(#soft)"/>
+  <text x="90" y="220" font-family="Georgia, 'Noto Serif', serif" font-size="34" letter-spacing="8"
+        fill="#d4af37">GAWESORANG</text>
+  <text x="90" y="840" font-family="Georgia, 'Noto Serif', serif" font-size="96" font-weight="bold"
+        fill="#f5e7c8"><tspan x="90" dy="0">POTONGAN 40%</tspan></text>
+  <text x="90" y="1010" font-family="Georgia, 'Noto Serif', serif" font-size="44"
+        fill="#f5e7c8" opacity="0.85">Berlaku akhir pekan ini saja</text>
+  <text x="90" y="1840" font-family="Georgia, 'Noto Serif', serif" font-size="28"
+        fill="#f5e7c8" opacity="0.6">#promo · sumber SVG editable</text>
+</svg>

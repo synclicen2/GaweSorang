@@ -2381,6 +2381,38 @@
         "gallery/template_desain/template_desain-12290307494-story1.png",
         "gallery/template_desain/template_desain-12290307494-story1.svg"
       ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Fokus",
+      "theme": "fokus",
+      "quote": "Tongkat kayu dan tongkat besi keduanya jadi besar kalau diarahkan",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12291407750.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12291407750",
+      "published_at": "2026-12-29T14:07:52Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12291407750.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12291407750.svg"
+      ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Konsistensi",
+      "theme": "konsistensi",
+      "quote": "Sedikit tapi rutin mengalahkan banyak tapi sesekali",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12291407335.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12291407335",
+      "published_at": "2026-12-29T14:07:52Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12291407335.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12291407335.svg"
+      ]
     }
   ]
 }

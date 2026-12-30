@@ -2497,6 +2497,48 @@
         "gallery/template_desain/template_desain-12300208560-story1.png",
         "gallery/template_desain/template_desain-12300208560-story1.svg"
       ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Kemajuan",
+      "theme": "kemajuan",
+      "quote": "Jangan bandingkan dirimu dengan orang lain, bandingkan dengan dirimu kemarin",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-12301406229.png",
+      "url": "",
+      "ticket": "kartu_kutipan-12301406229",
+      "published_at": "2026-12-30T14:06:35Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-12301406229.png",
+        "gallery/kartu_kutipan/kartu_kutipan-12301406229.svg"
+      ]
+    },
+    {
+      "line": "template_desain",
+      "label": "Template Desain",
+      "title": "Template Pengumuman #1",
+      "theme": "pengumuman",
+      "purpose": "pengumuman",
+      "headline": "SABTU · 19.00 WIB",
+      "sub": "Sesi belajar bersama terbuka untuk umum",
+      "variants": 5,
+      "image": "gallery/template_desain/template_desain-12301406169-feed0.png",
+      "url": "",
+      "ticket": "template_desain-12301406169",
+      "published_at": "2026-12-30T14:06:35Z",
+      "files": [
+        "gallery/template_desain/template_desain-12301406169-feed0.png",
+        "gallery/template_desain/template_desain-12301406169-feed0.svg",
+        "gallery/template_desain/template_desain-12301406169-feed1.png",
+        "gallery/template_desain/template_desain-12301406169-feed1.svg",
+        "gallery/template_desain/template_desain-12301406169-feed2.png",
+        "gallery/template_desain/template_desain-12301406169-feed2.svg",
+        "gallery/template_desain/template_desain-12301406169-story0.png",
+        "gallery/template_desain/template_desain-12301406169-story0.svg",
+        "gallery/template_desain/template_desain-12301406169-story1.png",
+        "gallery/template_desain/template_desain-12301406169-story1.svg"
+      ]
     }
   ]
 }

@@ -2765,6 +2765,38 @@
         "gallery/template_desain/template_desain-01010214253-story1.png",
         "gallery/template_desain/template_desain-01010214253-story1.svg"
       ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Kemajuan",
+      "theme": "kemajuan",
+      "quote": "Jangan bandingkan dirimu dengan orang lain, bandingkan dengan dirimu kemarin",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-01011401249.png",
+      "url": "",
+      "ticket": "kartu_kutipan-01011401249",
+      "published_at": "2027-01-01T14:01:52Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-01011401249.png",
+        "gallery/kartu_kutipan/kartu_kutipan-01011401249.svg"
+      ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Kerja Keras",
+      "theme": "kerja keras",
+      "quote": "Keringat hari ini adalah penghematan penyesalan esok",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-01011401997.png",
+      "url": "",
+      "ticket": "kartu_kutipan-01011401997",
+      "published_at": "2027-01-01T14:01:52Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-01011401997.png",
+        "gallery/kartu_kutipan/kartu_kutipan-01011401997.svg"
+      ]
     }
   ]
 }

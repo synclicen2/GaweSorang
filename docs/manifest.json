@@ -2797,6 +2797,74 @@
         "gallery/kartu_kutipan/kartu_kutipan-01011401997.png",
         "gallery/kartu_kutipan/kartu_kutipan-01011401997.svg"
       ]
+    },
+    {
+      "line": "kartu_kutipan",
+      "label": "Kartu Kutipan",
+      "title": "Kartu Kutipan: Konsistensi",
+      "theme": "konsistensi",
+      "quote": "Sedikit tapi rutin mengalahkan banyak tapi sesekali",
+      "author": "GaweSorang",
+      "image": "gallery/kartu_kutipan/kartu_kutipan-01020200138.png",
+      "url": "",
+      "ticket": "kartu_kutipan-01020200138",
+      "published_at": "2027-01-02T02:00:30Z",
+      "files": [
+        "gallery/kartu_kutipan/kartu_kutipan-01020200138.png",
+        "gallery/kartu_kutipan/kartu_kutipan-01020200138.svg"
+      ]
+    },
+    {
+      "line": "template_desain",
+      "label": "Template Desain",
+      "title": "Template Pengumuman #1",
+      "theme": "pengumuman",
+      "purpose": "pengumuman",
+      "headline": "SABTU · 19.00 WIB",
+      "sub": "Sesi belajar bersama terbuka untuk umum",
+      "variants": 5,
+      "image": "gallery/template_desain/template_desain-01020200522-feed0.png",
+      "url": "",
+      "ticket": "template_desain-01020200522",
+      "published_at": "2027-01-02T02:00:30Z",
+      "files": [
+        "gallery/template_desain/template_desain-01020200522-feed0.png",
+        "gallery/template_desain/template_desain-01020200522-feed0.svg",
+        "gallery/template_desain/template_desain-01020200522-feed1.png",
+        "gallery/template_desain/template_desain-01020200522-feed1.svg",
+        "gallery/template_desain/template_desain-01020200522-feed2.png",
+        "gallery/template_desain/template_desain-01020200522-feed2.svg",
+        "gallery/template_desain/template_desain-01020200522-story0.png",
+        "gallery/template_desain/template_desain-01020200522-story0.svg",
+        "gallery/template_desain/template_desain-01020200522-story1.png",
+        "gallery/template_desain/template_desain-01020200522-story1.svg"
+      ]
+    },
+    {
+      "line": "template_desain",
+      "label": "Template Desain",
+      "title": "Template Promo #2",
+      "theme": "promo",
+      "purpose": "promo",
+      "headline": "POTONGAN 40%",
+      "sub": "Berlaku akhir pekan ini saja",
+      "variants": 5,
+      "image": "gallery/template_desain/template_desain-01020200811-feed0.png",
+      "url": "",
+      "ticket": "template_desain-01020200811",
+      "published_at": "2027-01-02T02:00:31Z",
+      "files": [
+        "gallery/template_desain/template_desain-01020200811-feed0.png",
+        "gallery/template_desain/template_desain-01020200811-feed0.svg",
+        "gallery/template_desain/template_desain-01020200811-feed1.png",
+        "gallery/template_desain/template_desain-01020200811-feed1.svg",
+        "gallery/template_desain/template_desain-01020200811-feed2.png",
+        "gallery/template_desain/template_desain-01020200811-feed2.svg",
+        "gallery/template_desain/template_desain-01020200811-story0.png",
+        "gallery/template_desain/template_desain-01020200811-story0.svg",
+        "gallery/template_desain/template_desain-01020200811-story1.png",
+        "gallery/template_desain/template_desain-01020200811-story1.svg"
+      ]
     }
   ]
 }
